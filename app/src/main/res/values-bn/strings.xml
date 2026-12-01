@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReelGuard</string>
+    <string name="app_tagline">রিলস নিয়ন্ত্রণে, জীবন নিয়ন্ত্রণে</string>
+    <string name="accessibility_service_label">ReelGuard সুরক্ষা</string>
+    <string name="accessibility_service_description">শুধুমাত্র ভিউ আইডি ও স্ক্রল ইভেন্ট দেখে রিলস/শর্টস শনাক্ত করে। কখনো মেসেজ, টেক্সট বা পাসওয়ার্ড পড়ে না। ১০০% অফলাইন।</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_stats">পরিসংখ্যান</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_protection">সুরক্ষা স্ট্যাটাস</string>
+    <string name="notif_channel_protection_desc">ব্যাকগ্রাউন্ডে রিলগার্ডকে নির্ভরযোগ্যভাবে চালু রাখে</string>
+    <string name="notif_channel_alerts">লিমিট সতর্কতা</string>
+    <string name="notif_channel_alerts_desc" formatted="false">দৈনিক লিমিটের ৫০%, ৮০% ও ১০০% পূর্ণ হলে রিমাইন্ডার</string>
+    <string name="notif_protection_active_title">সুরক্ষা সক্রিয়</string>
+    <string name="notif_protection_active_body">আজ দেখা হয়েছে %1$d / %2$d রিলস</string>
+    <string name="notif_body_time_only">আজ আর %1$d / %2$d মিনিট বাকি আছে</string>
+    <string name="notif_body_both">%1$d / %2$d রিলস · %3$d মিনিট বাকি</string>
+    <string name="notif_protection_paused_title">সুরক্ষা বিরতিতে</string>
+    <string name="notif_protection_paused_body">পুনরায় চালু করতে ট্যাপ করুন</string>
+    <string name="notif_alert_50_title">দৈনিক লিমিটের ৫০% শেষ</string>
+    <string name="notif_alert_50_body">আপনি %2$dটির মধ্যে %1$dটি রিলস দেখেছেন (%3$s)।</string>
+    <string name="notif_alert_80_title">দৈনিক লিমিটের ৮০% শেষ</string>
+    <string name="notif_alert_80_body">ধীরে চলুন! আজ আর মাত্র %1$dটি রিলস বা %2$s বাকি আছে।</string>
+    <string name="notif_alert_100_title">আজকের লিমিট শেষ</string>
+    <string name="notif_alert_100_body">ReelGuard আজকের জন্য রিলস লক করেছে। একটু বিরতি নিন।</string>
+    <string name="notif_chat_pass_expired_title">মেসেজ মোড শেষ</string>
+    <string name="notif_chat_pass_expired_body">চ্যাট পাসের সময় শেষ। রিলস এখনো লক আছে।</string>
+
+    <!-- Onboarding -->
+    <string name="step_of">ধাপ %1$d / ৪</string>
+    <string name="skip">এড়িয়ে যান</string>
+    <string name="continue_btn">এগিয়ে যান</string>
+    <string name="next_btn">পরবর্তী</string>
+    <string name="finish_btn">ReelGuard শুরু করুন</string>
+    <string name="onboarding_1_title">আপনার সময় ফিরিয়ে নিন</string>
+    <string name="onboarding_1_desc">কোনো অ্যাকাউন্ট, ইন্টারনেট বা ট্র্যাকিং ছাড়াই শর্ট ভিডিও আসক্তি নিয়ন্ত্রণে রাখতে সাহায্য করে ReelGuard।</string>
+    <string name="choose_language">ভাষা নির্বাচন করুন / Choose Language</string>
+    <string name="change_lang_anytime">যেকোনো সময় সেটিংস থেকে ভাষা পরিবর্তন করতে পারবেন</string>
+    <string name="privacy_promise_title">১০০% ব্যক্তিগত ও অফলাইন</string>
+    <string name="privacy_bullet_1">কখনো মেসেজ, লেখা বা পাসওয়ার্ড পড়ে না</string>
+    <string name="privacy_bullet_2">কোনো INTERNET পারমিশন বা অ্যানালিটিক্স নেই</string>
+    <string name="privacy_bullet_3">সব হিসাব ও পয়েন্ট শুধু আপনার ফোনেই থাকে</string>
+
+    <string name="onboarding_2_title">অ্যাক্সেসিবিলিটি চালু করুন</string>
+    <string name="onboarding_2_desc">পর্দায় শর্ট ভিডিও চলছে কিনা তা শুধু শনাক্ত করার জন্য এটি প্রয়োজন।</string>
+    <string name="prominent_disclosure">গোপনীয়তা ঘোষণা</string>
+    <string name="disclosure_detail_1">রিলস, শর্টস বা টিকটক ফিড চিনতে শুধু ভিউ আইডি, ক্লাস নেম ও স্ক্রল ইভেন্ট দেখে।</string>
+    <string name="disclosure_detail_2">কখনো স্ক্রিনের টেক্সট, চ্যাট মেসেজ, কমেন্ট বা পাসওয়ার্ড পড়ে না ও সংরক্ষণ করে না।</string>
+    <string name="disclosure_detail_3">১০০% অফলাইন — আপনার ফোন থেকে কোনো তথ্য বাইরে যায় না।</string>
+    <string name="android_13_guide_title">Android 13+ সেটআপ গাইড (সাইডলোড APK)</string>
+    <string name="android_13_step_1">Accessibility-তে \"ReelGuard\" ট্যাপ করে OK দিন (ব্লক দেখালে ধাপ ২ দেখুন)।</string>
+    <string name="android_13_step_2">App Info খুলুন (অ্যাপ আইকনে চেপে ধরে App info)।</string>
+    <string name="android_13_step_3">উপরের ডানদিকের ৩-ডট মেনু &gt; \"Allow restricted settings\" ট্যাপ করুন।</string>
+    <string name="android_13_step_4">আবার Accessibility Settings-এ ফিরে ReelGuard চালু করুন।</string>
+    <string name="open_accessibility_settings">অ্যাক্সেসিবিলিটি সেটিংস খুলুন</string>
+    <string name="open_app_info">অ্যাপ ইনফো খুলুন</string>
+    <string name="accessibility_enabled_badge">অ্যাক্সেসিবিলিটি চালু আছে</string>
+    <string name="accessibility_pending_badge">অ্যাক্সেসিবিলিটি চালু করা বাকি</string>
+
+    <string name="onboarding_3_title">ভাসমান পিল ও শিল্ড অনুমতি</string>
+    <string name="onboarding_3_desc">উপরে লাইভ কাউন্টার পিল ও লিমিট শেষ হলে ব্লক স্ক্রিন দেখাতে \"Display over other apps\" অনুমতি দিন।</string>
+    <string name="overlay_card_title">অন্যান্য অ্যাপের উপরে দেখানোর অনুমতি</string>
+    <string name="overlay_card_desc">লাইভ পিল কখনো টাচ আটকায় না। শুধুমাত্র লিমিট শেষ হলেই ব্লক স্ক্রিন আসবে।</string>
+    <string name="open_overlay_settings">ওভারলে অনুমতি দিন</string>
+    <string name="overlay_enabled_badge">ওভারলে অনুমতি চালু আছে</string>
+    <string name="overlay_pending_badge">ওভারলে অনুমতি প্রয়োজন</string>
+
+    <string name="onboarding_4_title">ReelGuard চালু রাখুন</string>
+    <string name="onboarding_4_desc">নোটিফিকেশন চালু করুন এবং ব্যাটারি সেভার থেকে ছাড় দিন যেন ব্যাকগ্রাউন্ডে কাউন্টার বন্ধ না হয়।</string>
+    <string name="notif_perm_title">নোটিফিকেশন (Android 13+)</string>
+    <string name="notif_perm_desc" formatted="false">একটি ছোট স্ট্যাটাস নোটিফিকেশন ও ৫০%, ৮০%, ১০০% সতর্কতা দেখায়।</string>
+    <string name="grant_notifications">নোটিফিকেশন অনুমতি দিন</string>
+    <string name="notifications_granted">নোটিফিকেশন অনুমতি দেওয়া হয়েছে</string>
+    <string name="oem_battery_title">অটো-স্টার্ট ও ব্যাটারি সেভার</string>
+    <string name="oem_battery_desc">ব্যাকগ্রাউন্ডে সচল রাখতে আপনার ফোনের ব্র্যান্ড অনুযায়ী নির্দেশনা দেখুন।</string>
+    <string name="disable_battery_opt">ব্যাটারি সীমাবদ্ধতা বন্ধ করুন</string>
+    <string name="battery_opt_disabled">ব্যাটারি অপটিমাইজেশন বন্ধ আছে</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">সুপ্রভাত</string>
+    <string name="greeting_afternoon">শুভ অপরাহ্ণ</string>
+    <string name="greeting_evening">শুভ সন্ধ্যা</string>
+    <string name="greeting_night">সচেতন থাকুন</string>
+    <string name="protection_active">সুরক্ষা সক্রিয়</string>
+    <string name="protection_paused">সুরক্ষা বিরতিতে</string>
+    <string name="protection_active_desc">রিলস শনাক্তকরণ ও লিমিট গার্ড চলছে</string>
+    <string name="protection_paused_desc">পুনরায় চালু করতে সুইচ ট্যাপ করুন</string>
+    <string name="missing_accessibility_banner">অ্যাক্সেসিবিলিটি বন্ধ আছে। ReelGuard রিলস গুনতে বা ব্লক করতে পারছে না।</string>
+    <string name="missing_overlay_banner">ওভারলে অনুমতি বন্ধ আছে। পিল ও ব্লক স্ক্রিন দেখানো যাবে না।</string>
+    <string name="missing_notif_banner">নোটিফিকেশন অনুমতি বন্ধ আছে। লিমিট রিমাইন্ডার দেখা যাবে না।</string>
+    <string name="fix_btn">ঠিক করুন</string>
+    <string name="target_reels_label">লক্ষ্য: %1$d রিলস</string>
+    <string name="target_time_label">লক্ষ্য: %1$d মিনিট</string>
+    <string name="within_safe_limits">নিরাপদ সীমার মধ্যে</string>
+    <string name="approaching_limit">সীমার কাছাকাছি</string>
+    <string name="limit_reached_status">লিমিট পূর্ণ হয়েছে</string>
+    <string name="percent_consumed">%1$d%% ব্যবহৃত</string>
+    <string name="todays_target_plan">আজকের প্ল্যান</string>
+    <string name="plan_chip_prompt">আজ সর্বোচ্চ %1$d রিলস</string>
+    <string name="plan_time_prompt">আজ সর্বোচ্চ %1$d মিনিট</string>
+    <string name="custom_rule">কাস্টম</string>
+    <string name="active_badge">চালু</string>
+    <string name="start_chat_pass">%1$d মিনিটের চ্যাট পাস</string>
+    <string name="chat_pass_running">মেসেজ মোড চালু · %1$s বাকি</string>
+    <string name="stop_chat_pass">বন্ধ</string>
+    <string name="todays_app_breakdown">আজকের অ্যাপ-ভিত্তিক হিসাব</string>
+    <string name="apps_monitored_count">%1$dটি অ্যাপ নজরদারিতে</string>
+    <string name="reels_unit">রিলস</string>
+    <string name="mins_unit">মিনিট</string>
+    <string name="streak_days">%1$d দিন</string>
+    <string name="points_short">%1$dp</string>
+
+    <!-- Stats -->
+    <string name="usage_analytics">ব্যবহারের পরিসংখ্যান</string>
+    <string name="stats_subtitle">গত ৭ দিনের রিলস ও ফোকাস বিশ্লেষণ</string>
+    <string name="daily_reel_count">দৈনিক রিলস সংখ্যা</string>
+    <string name="daily_limit_tag">দৈনিক লিমিট: %1$d</string>
+    <string name="safe_pace">নিরাপদ গতি</string>
+    <string name="days_safe_summary">৭ দিনের মধ্যে %1$d দিন সীমার মধ্যে</string>
+    <string name="weekly_total">সাপ্তাহিক মোট</string>
+    <string name="daily_average">দৈনিক গড়</string>
+    <string name="best_day">সেরা দিন</string>
+    <string name="current_streak">বর্তমান স্ট্রিক</string>
+    <string name="reels_per_day">রিলস/দিন</string>
+    <string name="days_unit">%1$d দিন</string>
+    <string name="zero_knowledge_title">৯০ দিনের লোকাল ইতিহাস</string>
+    <string name="zero_knowledge_desc">৯০ দিনের ইতিহাস শুধুমাত্র আপনার ফোনেই সংরক্ষিত থাকে। ১০০% অফলাইন।</string>
+    <string name="no_data_yet">এখনো কোনো রিলস গণনা হয়নি</string>
+
+    <!-- Block & Unlock -->
+    <string name="block_title">আজকের লিমিট শেষ</string>
+    <string name="block_subtitle">স্ক্রলিং থামিয়ে কাজে ফিরে যান</string>
+    <string name="reels_watched_label">রিলস দেখা হয়েছে</string>
+    <string name="time_spent_label">রিলসে সময়</string>
+    <string name="cooling_wait">একটু শ্বাস নিন… %1$ds</string>
+    <string name="cooling_ready">বিরতি শেষ। নিচের একটি অপশন বেছে নিন।</string>
+    <string name="solve_math_btn">অঙ্ক সমাধান (+%1$d %2$s) · %3$d/%4$d বাকি</string>
+    <string name="max_extensions_used">আজকের সর্বোচ্চ এক্সটেনশন (%1$d/%2$d) শেষ</string>
+    <string name="use_points_btn">১০ পয়েন্ট ব্যবহার (+%1$d %2$s) · পয়েন্ট: %3$d</string>
+    <string name="not_enough_points">১০ পয়েন্ট প্রয়োজন (আছে: %1$d)</string>
+    <string name="message_mode_btn">মেসেজ মোড (%1$d মিনিট) · %2$d/%3$d বাকি</string>
+    <string name="message_mode_exhausted">আজকের চ্যাট পাস (%1$d/%2$d) শেষ</string>
+    <string name="go_home_btn">হোম স্ক্রিনে ফিরুন</string>
+    <string name="math_challenge_title">অঙ্ক সমাধান চ্যালেঞ্জ</string>
+    <string name="question_progress">প্রশ্ন %1$d / ৩</string>
+    <string name="wrong_answer_reset">ভুল উত্তর! নতুন প্রশ্ন তৈরি হচ্ছে…</string>
+    <string name="message_mode_toast">রিলস লক করা আছে, আপনি মেসেজ মোডে আছেন</string>
+    <string name="pill_chat_prefix">চ্যাট %1$s</string>
+    <string name="pill_nudge_text">সচেতন বিরতি · %1$d রিলস</string>
+
+    <!-- Settings -->
+    <string name="settings_title">সেটিংস ও নিয়ন্ত্রণ</string>
+    <string name="settings_subtitle">লিমিট, পিল, অ্যাপ ও থিম সাজান</string>
+    <string name="permissions_status">পারমিশনের অবস্থা</string>
+    <string name="perm_accessibility">অ্যাক্সেসিবিলিটি সার্ভিস</string>
+    <string name="perm_overlay">অন্যান্য অ্যাপের উপরে ওভারলে</string>
+    <string name="perm_notifications">নোটিফিকেশন</string>
+    <string name="perm_battery">ব্যাটারি সীমাহীন</string>
+    <string name="perm_ok">সচল</string>
+    <string name="limits_budget">লিমিট ও বাজেট</string>
+    <string name="limit_mode">লিমিটের ধরন</string>
+    <string name="mode_reels">রিলস সংখ্যা</string>
+    <string name="mode_time">শুধু সময়</string>
+    <string name="mode_both">উভয়ই</string>
+    <string name="daily_reel_limit">দৈনিক রিলস লিমিট</string>
+    <string name="daily_time_limit">দৈনিক সময় লিমিট</string>
+    <string name="per_app_override">অ্যাপ-ভিত্তিক আলাদা লিমিট</string>
+    <string name="per_app_override_desc">প্রতিটি অ্যাপের জন্য আলাদা লিমিট সেট করুন</string>
+    <string name="daily_reset_time">দৈনিক রিসেটের সময়</string>
+    <string name="monitored_apps">নজরদারিকৃত অ্যাপ</string>
+    <string name="pill_settings">ডায়নামিক পিল</string>
+    <string name="pill_show_always">পুরো অ্যাপ জুড়ে পিল দেখান</string>
+    <string name="pill_show_always_desc">বন্ধ থাকলে শুধু রিলস স্ক্রিনে দেখাবে</string>
+    <string name="pill_hide">ভাসমান পিল লুকান</string>
+    <string name="pill_size">পিলের আকার</string>
+    <string name="pill_opacity">পিলের স্বচ্ছতা</string>
+    <string name="pill_offset">উপর থেকে দূরত্ব</string>
+    <string name="debug_mode">ডিবাগ মোড</string>
+    <string name="debug_mode_desc">পিলে শনাক্তকৃত অ্যাপ ও স্ক্রিনের ধরন এবং লাইভ ডায়াগনস্টিকস দেখান</string>
+    <string name="calibration_dump_btn">পর্দার ক্যালিব্রেশন লগ ডাম্প করুন</string>
+    <string name="calibration_share_btn">ক্যালিব্রেশন লগ শেয়ার করুন</string>
+    <string name="diag_title">লাইভ ডায়াগনস্টিকস ও পরীক্ষা</string>
+    <string name="diag_service_status">সার্ভিস সংযোগ: %1$s</string>
+    <string name="diag_events_monitored">নজরদারিকৃত ইভেন্ট: %1$d / মোট %2$d</string>
+    <string name="diag_overlay_mode">ওভারলে মোড: %1$s</string>
+    <string name="diag_last_event">সর্বশেষ ইভেন্ট: %1$s (%2$s)</string>
+    <string name="diag_last_detection">সর্বশেষ শনাক্তকরণ: রিলস=%1$s (স্কোর: %2$d)</string>
+    <string name="diag_swipes_counted">সোয়াইপ গণনা: %1$d</string>
+    <string name="diag_test_pill">পিল পরীক্ষা (৫ সে.)</string>
+    <string name="diag_test_block">ব্লক স্ক্রিন পরীক্ষা</string>
+    <string name="diag_dump_10s">১০ সেকেন্ডে উইন্ডো ডাম্প করুন</string>
+    <string name="diag_clear_log">লগ মুছুন</string>
+    <string name="diag_log_cleared">ক্যালিব্রেশন লগ মোছা হয়েছে</string>
+    <string name="detection_mode">শনাক্তকরণের ধরন</string>
+    <string name="mode_auto">অটো</string>
+    <string name="mode_strict">স্ট্রিক্ট</string>
+    <string name="mode_aggressive">অ্যাগ্রেসিভ</string>
+    <string name="unmonitored_banner">রিলগার্ড শুরু করতে সেটিংস > নজরদারিকৃত অ্যাপ থেকে %1$s চালু করুন।</string>
+    <string name="device_check_title">ডিভাইস পরীক্ষা ও ওএম অপটিমাইজেশন</string>
+    <string name="detected_oem_label">শনাক্তকৃত ব্র্যান্ড: %1$s</string>
+    <string name="reduce_effects">ইফেক্ট ও অ্যানিমেশন কমান</string>
+    <string name="reduce_effects_desc">গ্লাস ব্লার, অ্যানিমেটেড ব্যাকগ্রাউন্ড ও পিল মোশন বন্ধ করুন</string>
+    <string name="reminders_nudges">রিমাইন্ডার ও সতর্কতা</string>
+    <string name="notify_50">৫০% সতর্কতা নোটিফিকেশন</string>
+    <string name="notify_80">৮০% সতর্কতা নোটিফিকেশন</string>
+    <string name="notify_100">১০০% লিমিট নোটিফিকেশন</string>
+    <string name="nudge_every">প্রতি N রিলস পর পিলে সতর্কতা</string>
+    <string name="challenge_settings">আনলক ও মেসেজ মোড</string>
+    <string name="challenge_difficulty">অঙ্কের কঠিনতা</string>
+    <string name="diff_easy">সহজ</string>
+    <string name="diff_medium">মাঝারি</string>
+    <string name="diff_hard">কঠিন</string>
+    <string name="reward_reels">অঙ্ক পুরস্কার (রিলস)</string>
+    <string name="reward_minutes">অঙ্ক পুরস্কার (মিনিট)</string>
+    <string name="max_extensions">সর্বোচ্চ এক্সটেনশন / দিন</string>
+    <string name="chat_pass_duration">চ্যাট পাসের সময়</string>
+    <string name="max_chat_passes">সর্বোচ্চ চ্যাট পাস / দিন</string>
+    <string name="settings_lock">সেটিংস লক সুরক্ষা</string>
+    <string name="settings_lock_desc">লিমিট বাড়াতে বা সুরক্ষা বন্ধ করতে অঙ্ক + ৩০ সেকেন্ড অপেক্ষা লাগবে</string>
+    <string name="theme_appearance">থিম ও চেহারা</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="theme_dark">ডার্ক</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_amoled">অ্যামোলেড</string>
+    <string name="language_section">ভাষা / Language</string>
+    <string name="data_privacy">ব্যাকআপ, রিসেট ও গোপনীয়তা</string>
+    <string name="export_backup">JSON ব্যাকআপ এক্সপোর্ট</string>
+    <string name="import_backup">JSON ব্যাকআপ ইমপোর্ট</string>
+    <string name="reset_all_data">সব তথ্য রিসেট করুন</string>
+    <string name="how_it_works_privacy">কিভাবে কাজ করে ও গোপনীয়তা</string>
+    <string name="backup_exported">ব্যাকআপ সফলভাবে সংরক্ষিত হয়েছে</string>
+    <string name="backup_imported">ব্যাকআপ সফলভাবে রিস্টোর হয়েছে</string>
+    <string name="backup_failed">ব্যাকআপ ত্রুটি: %1$s</string>
+    <string name="reset_confirm_title">সব তথ্য মুছে ফেলবেন?</string>
+    <string name="reset_confirm_msg">এতে ৯০ দিনের সব পরিসংখ্যান, স্ট্রিক, পয়েন্ট মুছে যাবে এবং ডিফল্ট লিমিট ফিরে আসবে।</string>
+    <string name="cancel">বাতিল</string>
+    <string name="confirm">নিশ্চিত করুন</string>
+
+    <!-- Settings Lock Dialog -->
+    <string name="settings_lock_title">সেটিংস সুরক্ষা</string>
+    <string name="settings_lock_subtitle">সুরক্ষা শিথিল করতে ৩০ সেকেন্ড অপেক্ষা করুন এবং অঙ্কটি সমাধান করুন।</string>
+    <string name="wait_seconds">আনলক করতে %1$ds অপেক্ষা করুন</string>
+    <string name="wait_complete">সময় শেষ! উত্তর লিখুন</string>
+    <string name="unlock_btn">নিশ্চিত ও আনলক</string>
+
+    <!-- Privacy Screen -->
+    <string name="privacy_hero_badge">১০০% অফলাইন ও ব্যক্তিগত</string>
+    <string name="privacy_hero_title">আপনার কোনো তথ্য ফোনের বাইরে যায় না</string>
+    <string name="privacy_hero_desc">সম্পূর্ণ ইন্টারনেটবিহীন নিরাপদ স্থাপত্য।</string>
+    <string name="privacy_a11y_title">অ্যাক্সেসিবিলিটি যেভাবে কাজ করে</string>
+    <string name="privacy_a11y_ok_1">রিলস, শর্টস বা টিকটক প্লেয়ার চিনতে শুধুমাত্র ভিউ আইডি, ক্লাস নেম ও বাউন্ডস দেখে।</string>
+    <string name="privacy_a11y_ok_2">প্রতিটি রিল সোয়াইপ গুনতে শুধুমাত্র স্ক্রল ইভেন্ট পর্যবেক্ষণ করে।</string>
+    <string name="privacy_a11y_no_1">কখনো স্ক্রিনের লেখা, চ্যাট মেসেজ বা কমেন্ট পড়ে না।</string>
+    <string name="privacy_a11y_no_2">কখনো পাসওয়ার্ড, ওটিপি বা ব্যাংকিং তথ্য স্পর্শ করে না।</string>
+    <string name="privacy_no_internet_title">INTERNET পারমিশন নেই</string>
+    <string name="privacy_no_internet_desc">ReelGuard-এর AndroidManifest.xml ফাইলে INTERNET পারমিশন রাখা হয়নি। অ্যান্ড্রয়েড সিস্টেম নিজেই কোনো নেটওয়ার্ক সংযোগ হতে দেয় না।</string>
+</resources>

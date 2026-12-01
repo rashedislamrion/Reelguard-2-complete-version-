@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=412, height=915, initial-scale=1.0, user-scalable=no" name="viewport"/>
+<title>ReelGuard - Step 2</title>
+<!-- Google Fonts: Space Grotesk & Hanken Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=Space+Grotesk:wght@400..700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#bacabf",
+            "secondary": "#7bd0ff",
+            "tertiary-fixed": "#ffddb4",
+            "tertiary-fixed-dim": "#ffb955",
+            "surface-bright": "#2e3a48",
+            "on-primary-container": "#006244",
+            "surface-container": "#15202e",
+            "on-primary-fixed-variant": "#005137",
+            "surface-tint": "#23e1a1",
+            "inverse-surface": "#d7e3f6",
+            "on-tertiary-fixed": "#291800",
+            "surface-variant": "#2a3644",
+            "on-surface": "#d7e3f6",
+            "inverse-on-surface": "#26313f",
+            "tertiary-container": "#ffc069",
+            "surface-container-highest": "#2a3644",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-tertiary": "#452b00",
+            "surface-container-lowest": "#040f1c",
+            "on-tertiary-container": "#774d00",
+            "primary-container": "#2ee6a6",
+            "on-error": "#690005",
+            "outline-variant": "#3b4a42",
+            "tertiary": "#ffe3c3",
+            "on-secondary-container": "#00374d",
+            "on-secondary": "#00354a",
+            "surface-container-low": "#101c2a",
+            "background": "#081421",
+            "on-background": "#d7e3f6",
+            "error-container": "#93000a",
+            "surface": "#081421",
+            "error": "#ffb4ab",
+            "primary-fixed-dim": "#23e1a1",
+            "on-primary": "#003825",
+            "primary-fixed": "#52febc",
+            "outline": "#85948a",
+            "on-secondary-fixed": "#001e2c",
+            "secondary-fixed-dim": "#7bd0ff",
+            "inverse-primary": "#006c4b",
+            "on-error-container": "#ffdad6",
+            "primary": "#80ffc7",
+            "surface-dim": "#081421",
+            "secondary-fixed": "#c4e7ff",
+            "on-tertiary-fixed-variant": "#633f00",
+            "surface-container-high": "#1f2b39",
+            "secondary-container": "#00a6e0",
+            "on-primary-fixed": "#002114"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "2xl": "1.25rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "margin": "1.25rem",
+            "space-xl": "1.75rem",
+            "gutter": "1rem",
+            "space-lg": "1.25rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Hanken Grotesk"],
+            "body-md": ["Hanken Grotesk"],
+            "headline-md": ["Space Grotesk"],
+            "label-lg": ["Hanken Grotesk"],
+            "headline-sm": ["Space Grotesk"],
+            "display-lg": ["Space Grotesk"],
+            "headline-lg": ["Space Grotesk"],
+            "title-md": ["Hanken Grotesk"],
+            "body-sm": ["Hanken Grotesk"],
+            "body-lg": ["Hanken Grotesk"],
+            "label-md": ["Hanken Grotesk"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-family: 'Material Symbols Outlined';
+      font-weight: normal;
+      font-style: normal;
+      font-size: 24px;
+      line-height: 1;
+      letter-spacing: normal;
+      text-transform: none;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      -webkit-font-feature-settings: 'liga';
+      -webkit-font-smoothing: antialiased;
+    }
+    body {
+      background-color: #081421;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased flex justify-center items-start min-h-screen">
+<!-- 412x915 Portrait Canvas -->
+<main class="w-[412px] min-h-[915px] h-[915px] flex flex-col justify-between px-margin pt-space-lg pb-space-lg relative overflow-hidden bg-background">
+<!-- Top Bar: Step Indicator & Skip Button -->
+<header class="w-full flex items-center justify-between shrink-0 mb-space-sm">
+<div class="flex flex-col gap-1.5">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">Step 2 of 4</span>
+<!-- 4-Segment Progress Indicator (First 2 Filled Mint) -->
+<div class="flex items-center gap-1.5 w-32">
+<div class="h-1 flex-1 rounded-full bg-primary-container"></div>
+<div class="h-1 flex-1 rounded-full bg-primary-container"></div>
+<div class="h-1 flex-1 rounded-full bg-surface-container-highest"></div>
+<div class="h-1 flex-1 rounded-full bg-surface-container-highest"></div>
+</div>
+</div>
+<button class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors py-1.5 px-3 rounded-lg active:opacity-85" type="button">
+        Skip
+      </button>
+</header>
+<!-- Scrollable/Content Stack -->
+<div class="flex-1 flex flex-col justify-center gap-space-lg py-1">
+<!-- Hero Section: Padlock with Checkmark + Headings -->
+<section class="flex flex-col items-center text-center">
+<!-- Ambient Radial Glow Behind Hero Icon -->
+<div class="relative flex items-center justify-center mb-space-sm">
+<div class="absolute w-20 h-20 rounded-full bg-primary-container/15 blur-xl pointer-events-none"></div>
+<div class="w-16 h-16 rounded-2xl bg-surface-container-high border border-outline-variant/40 flex items-center justify-center relative shadow-inner">
+<span class="material-symbols-outlined text-[36px] bg-gradient-to-tr from-primary-container to-secondary bg-clip-text text-transparent" style="font-variation-settings: 'FILL' 1;">
+              lock_person
+            </span>
+</div>
+</div>
+<h1 class="text-headline-md font-headline-md text-on-surface mb-1">
+          100% Private &amp; Secure
+        </h1>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-[340px]">
+          Your privacy is non-negotiable. ReelGuard is engineered to work strictly on your device.
+        </p>
+</section>
+<!-- Main Tactical Assurance Card (20dp corners, 1dp outline) -->
+<section class="w-full bg-surface-container-low border border-outline-variant/40 rounded-2xl p-space-md flex flex-col gap-space-md">
+<!-- Three Check Rows -->
+<div class="flex flex-col gap-3.5">
+<!-- Row 1 -->
+<div class="flex items-start gap-3">
+<div class="mt-0.5 w-6 h-6 rounded-full bg-surface-container-high border border-outline-variant/50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">
+                check
+              </span>
+</div>
+<div class="flex flex-col">
+<span class="text-title-md font-title-md text-on-surface text-[15px] leading-5">Never reads text or passwords</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5 leading-[17px]">
+                ReelGuard only detects when a reels player container is rendered on screen. It cannot see your messages, comments, passwords, or personal feeds.
+              </p>
+</div>
+</div>
+<!-- Divider -->
+<div class="h-[1px] w-full bg-outline-variant/20"></div>
+<!-- Row 2 -->
+<div class="flex items-start gap-3">
+<div class="mt-0.5 w-6 h-6 rounded-full bg-surface-container-high border border-outline-variant/50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">
+                check
+              </span>
+</div>
+<div class="flex flex-col">
+<span class="text-title-md font-title-md text-on-surface text-[15px] leading-5">Works fully offline</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5 leading-[17px]">
+                Zero cloud servers, zero analytics SDKs, and zero telemetry. All stats stay on your phone.
+              </p>
+</div>
+</div>
+<!-- Divider -->
+<div class="h-[1px] w-full bg-outline-variant/20"></div>
+<!-- Row 3 -->
+<div class="flex items-start gap-3">
+<div class="mt-0.5 w-6 h-6 rounded-full bg-surface-container-high border border-outline-variant/50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">
+                check
+              </span>
+</div>
+<div class="flex flex-col">
+<span class="text-title-md font-title-md text-on-surface text-[15px] leading-5">No account, no permissions</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5 leading-[17px]">
+                No email, no phone number, and zero INTERNET permission declared in AndroidManifest.
+              </p>
+</div>
+</div>
+</div>
+<!-- Privacy Guarantee Telemetry Badge -->
+<div class="mt-1 pt-2.5 border-t border-outline-variant/30 flex items-center justify-center">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant/40">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+<span class="text-label-sm font-label-sm text-primary uppercase tracking-wider font-semibold">
+              Verified 0KB Network Usage
+            </span>
+</div>
+</div>
+</section>
+</div>
+<!-- Bottom Actions: Primary Pill CTA & Secondary Sub-link -->
+<footer class="w-full shrink-0 flex flex-col items-center gap-space-sm pt-space-xs">
+<button class="w-full h-[52px] bg-primary-container text-on-primary-fixed rounded-full flex items-center justify-center gap-2 font-label-lg text-label-lg font-bold tracking-tight active:opacity-85 transition-all shadow-sm" type="button">
+<span>Next: Permissions</span>
+<span class="material-symbols-outlined text-[20px]">
+          arrow_forward
+        </span>
+</button>
+<button class="py-2 text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors active:opacity-80" type="button">
+        Read full privacy architecture
+      </button>
+</footer>
+</main>
+</body></html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ReelGuard - Onboarding Step 1</title>
+<!-- Google Fonts: Space Grotesk & Hanken Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with configuration -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#bacabf",
+            "secondary": "#7bd0ff",
+            "tertiary-fixed": "#ffddb4",
+            "tertiary-fixed-dim": "#ffb955",
+            "surface-bright": "#2e3a48",
+            "on-primary-container": "#006244",
+            "surface-container": "#15202e",
+            "on-primary-fixed-variant": "#005137",
+            "surface-tint": "#23e1a1",
+            "inverse-surface": "#d7e3f6",
+            "on-tertiary-fixed": "#291800",
+            "surface-variant": "#2a3644",
+            "on-surface": "#d7e3f6",
+            "inverse-on-surface": "#26313f",
+            "tertiary-container": "#ffc069",
+            "surface-container-highest": "#2a3644",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-tertiary": "#452b00",
+            "surface-container-lowest": "#040f1c",
+            "on-tertiary-container": "#774d00",
+            "primary-container": "#2ee6a6",
+            "on-error": "#690005",
+            "outline-variant": "#3b4a42",
+            "tertiary": "#ffe3c3",
+            "on-secondary-container": "#00374d",
+            "on-secondary": "#00354a",
+            "surface-container-low": "#101c2a",
+            "background": "#081421",
+            "on-background": "#d7e3f6",
+            "error-container": "#93000a",
+            "surface": "#081421",
+            "error": "#ffb4ab",
+            "primary-fixed-dim": "#23e1a1",
+            "on-primary": "#003825",
+            "primary-fixed": "#52febc",
+            "outline": "#85948a",
+            "on-secondary-fixed": "#001e2c",
+            "secondary-fixed-dim": "#7bd0ff",
+            "inverse-primary": "#006c4b",
+            "on-error-container": "#ffdad6",
+            "primary": "#80ffc7",
+            "surface-dim": "#081421",
+            "secondary-fixed": "#c4e7ff",
+            "on-tertiary-fixed-variant": "#633f00",
+            "surface-container-high": "#1f2b39",
+            "secondary-container": "#00a6e0",
+            "on-primary-fixed": "#002114"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "margin": "1.25rem",
+            "space-xl": "1.75rem",
+            "gutter": "1rem",
+            "space-lg": "1.25rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Hanken Grotesk"],
+            "body-md": ["Hanken Grotesk"],
+            "headline-md": ["Space Grotesk"],
+            "label-lg": ["Hanken Grotesk"],
+            "headline-sm": ["Space Grotesk"],
+            "display-lg": ["Space Grotesk"],
+            "headline-lg": ["Space Grotesk"],
+            "title-md": ["Hanken Grotesk"],
+            "body-sm": ["Hanken Grotesk"],
+            "body-lg": ["Hanken Grotesk"],
+            "label-md": ["Hanken Grotesk"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex justify-center items-center selection:bg-primary-container selection:text-on-primary">
+<!-- Viewport Shell (Standard Android 412x915 Portrait Canvas) -->
+<main class="w-full max-w-[412px] min-h-[915px] h-[915px] bg-surface flex flex-col justify-between p-margin relative overflow-hidden">
+<!-- Ambient Bio-luminescent Glow Behind Shield -->
+<div class="absolute top-[22%] left-1/2 -translate-x-1/2 w-64 h-64 bg-primary-container opacity-[0.08] blur-[64px] pointer-events-none rounded-full"></div>
+<!-- Header Section: Segmented Step Progress & Skip Action -->
+<header class="w-full pt-space-xs flex flex-col gap-space-sm z-10">
+<!-- Status Meta Bar: Indicator text + Skip Button -->
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant tracking-wider">Step 1 of 4</span>
+<button class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface active:opacity-75 transition-opacity px-space-xs py-1 rounded" type="button">
+          Skip
+        </button>
+</div>
+<!-- 4 Segmented Progress Bars (Segment 1 Active) -->
+<div aria-valuemax="4" aria-valuemin="1" aria-valuenow="1" class="grid grid-cols-4 gap-2 w-full pt-1" role="progressbar">
+<!-- Step 1: Active Mint Fill -->
+<div class="h-1 rounded-full bg-primary-container transition-all"></div>
+<!-- Step 2: Unfilled Outline Rail -->
+<div class="h-1 rounded-full bg-surface-container-highest"></div>
+<!-- Step 3: Unfilled Outline Rail -->
+<div class="h-1 rounded-full bg-surface-container-highest"></div>
+<!-- Step 4: Unfilled Outline Rail -->
+<div class="h-1 rounded-full bg-surface-container-highest"></div>
+</div>
+</header>
+<!-- Center Content: Guardian Emblem, Headline, Supportive Subtitle & Language Bento Card -->
+<section class="flex flex-col items-center text-center my-auto z-10">
+<!-- Hero Centerpiece: Glowing Mint Shield Container -->
+<div class="relative mb-space-lg">
+<!-- Radiance Aura -->
+<div class="absolute inset-0 rounded-full bg-primary-container opacity-20 blur-xl scale-125"></div>
+<!-- Outer Circular Boundary -->
+<div class="relative w-24 h-24 rounded-full bg-surface-container border border-outline-variant/50 flex items-center justify-center">
+<!-- Inner Core Vessel -->
+<div class="w-16 h-16 rounded-full bg-surface-container-high border border-outline-variant/40 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container text-[36px]" style="font-variation-settings: 'FILL' 1;">
+              shield
+            </span>
+</div>
+</div>
+</div>
+<!-- Core Messaging -->
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-sm">
+        Take back your time
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[340px] px-2 leading-relaxed">
+        ReelGuard helps you set healthy boundaries on short videos without guilt, judgment, or cloud tracking.
+      </p>
+<!-- Language Selector Module (Tactical Deep Container Card) -->
+<div class="w-full mt-space-xl bg-surface-container border border-outline-variant/40 rounded-xl p-space-md text-left">
+<div class="flex items-center gap-2 mb-space-sm">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">
+            translate
+          </span>
+<h2 class="font-label-lg text-label-lg text-on-surface">
+            Choose Language / ভাষা নির্বাচন করুন
+          </h2>
+</div>
+<div aria-label="Language selection" class="grid grid-cols-2 gap-space-sm mt-3" role="radiogroup">
+<!-- English Option (Selected State) -->
+<button aria-checked="true" class="lang-pill group flex items-center justify-between px-space-md py-3 rounded-full bg-surface-container-high border border-primary-container text-on-surface transition-all active:scale-95" id="lang-en" onclick="selectLanguage('en')" role="radio" type="button">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-lg text-label-lg font-semibold text-primary">English</span>
+</div>
+<span class="material-symbols-outlined text-primary-container text-[18px]" style="font-variation-settings: 'FILL' 1;">
+              check_circle
+            </span>
+</button>
+<!-- Bengali Option (Secondary State) -->
+<button aria-checked="false" class="lang-pill group flex items-center justify-between px-space-md py-3 rounded-full bg-surface-container-high border border-outline-variant/50 text-on-surface-variant hover:border-outline hover:text-on-surface transition-all active:scale-95" id="lang-bn" onclick="selectLanguage('bn')" role="radio" type="button">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span class="font-label-lg text-label-lg font-medium">বাংলা</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[18px] opacity-0 group-hover:opacity-40">
+              radio_button_unchecked
+            </span>
+</button>
+</div>
+</div>
+</section>
+<!-- Bottom Actions: Primary Pill Trigger & Assurance Reassurance Text -->
+<footer class="w-full flex flex-col items-center gap-space-sm pb-space-sm z-10">
+<button class="w-full py-4 bg-primary-container hover:bg-primary-fixed text-on-primary-fixed font-label-lg text-label-lg font-bold rounded-xl active:opacity-85 transition-all text-center flex items-center justify-center gap-2 tracking-wide shadow-none" type="button">
+<span>Continue</span>
+<span class="material-symbols-outlined text-[20px]">
+          arrow_forward
+        </span>
+</button>
+<p class="font-body-sm text-body-sm text-on-surface-variant/80 text-center tracking-normal">
+        You can change language anytime in settings
+      </p>
+</footer>
+</main>
+<!-- Lightweight Interactive Script for Language Toggle Demonstration -->
+<script>
+    function selectLanguage(lang) {
+      const enBtn = document.getElementById('lang-en');
+      const bnBtn = document.getElementById('lang-bn');
+      
+      if (lang === 'en') {
+        enBtn.setAttribute('aria-checked', 'true');
+        enBtn.className = 'lang-pill group flex items-center justify-between px-space-md py-3 rounded-full bg-surface-container-high border border-primary-container text-on-surface transition-all active:scale-95';
+        enBtn.innerHTML = `
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+            <span class="font-label-lg text-label-lg font-semibold text-primary">English</span>
+          </div>
+          <span class="material-symbols-outlined text-primary-container text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+        `;
+        
+        bnBtn.setAttribute('aria-checked', 'false');
+        bnBtn.className = 'lang-pill group flex items-center justify-between px-space-md py-3 rounded-full bg-surface-container-high border border-outline-variant/50 text-on-surface-variant hover:border-outline hover:text-on-surface transition-all active:scale-95';
+        bnBtn.innerHTML = `
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+            <span class="font-label-lg text-label-lg font-medium">বাংলা</span>
+          </div>
+          <span class="material-symbols-outlined text-outline-variant text-[18px] opacity-0 group-hover:opacity-40">radio_button_unchecked</span>
+        `;
+      } else {
+        bnBtn.setAttribute('aria-checked', 'true');
+        bnBtn.className = 'lang-pill group flex items-center justify-between px-space-md py-3 rounded-full bg-surface-container-high border border-primary-container text-on-surface transition-all active:scale-95';
+        bnBtn.innerHTML = `
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+            <span class="font-label-lg text-label-lg font-semibold text-primary">বাংলা</span>
+          </div>
+          <span class="material-symbols-outlined text-primary-container text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+        `;
+        
+        enBtn.setAttribute('aria-checked', 'false');
+        enBtn.className = 'lang-pill group flex items-center justify-between px-space-md py-3 rounded-full bg-surface-container-high border border-outline-variant/50 text-on-surface-variant hover:border-outline hover:text-on-surface transition-all active:scale-95';
+        enBtn.innerHTML = `
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+            <span class="font-label-lg text-label-lg font-medium">English</span>
+          </div>
+          <span class="material-symbols-outlined text-outline-variant text-[18px] opacity-0 group-hover:opacity-40">radio_button_unchecked</span>
+        `;
+      }
+    }
+  </script>
+</body></html>

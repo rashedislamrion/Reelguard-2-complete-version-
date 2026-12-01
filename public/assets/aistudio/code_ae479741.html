@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=412, height=915, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>ReelGuard - Accessibility Setup</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#bacabf",
+            "secondary": "#7bd0ff",
+            "tertiary-fixed": "#ffddb4",
+            "tertiary-fixed-dim": "#ffb955",
+            "surface-bright": "#2e3a48",
+            "on-primary-container": "#006244",
+            "surface-container": "#15202e",
+            "on-primary-fixed-variant": "#005137",
+            "surface-tint": "#23e1a1",
+            "inverse-surface": "#d7e3f6",
+            "on-tertiary-fixed": "#291800",
+            "surface-variant": "#2a3644",
+            "on-surface": "#d7e3f6",
+            "inverse-on-surface": "#26313f",
+            "tertiary-container": "#ffc069",
+            "surface-container-highest": "#2a3644",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-tertiary": "#452b00",
+            "surface-container-lowest": "#040f1c",
+            "on-tertiary-container": "#774d00",
+            "primary-container": "#2ee6a6",
+            "on-error": "#690005",
+            "outline-variant": "#3b4a42",
+            "tertiary": "#ffe3c3",
+            "on-secondary-container": "#00374d",
+            "on-secondary": "#00354a",
+            "surface-container-low": "#101c2a",
+            "background": "#081421",
+            "on-background": "#d7e3f6",
+            "error-container": "#93000a",
+            "surface": "#081421",
+            "error": "#ffb4ab",
+            "primary-fixed-dim": "#23e1a1",
+            "on-primary": "#003825",
+            "primary-fixed": "#52febc",
+            "outline": "#85948a",
+            "on-secondary-fixed": "#001e2c",
+            "secondary-fixed-dim": "#7bd0ff",
+            "inverse-primary": "#006c4b",
+            "on-error-container": "#ffdad6",
+            "primary": "#80ffc7",
+            "surface-dim": "#081421",
+            "secondary-fixed": "#c4e7ff",
+            "on-tertiary-fixed-variant": "#633f00",
+            "surface-container-high": "#1f2b39",
+            "secondary-container": "#00a6e0",
+            "on-primary-fixed": "#002114"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "margin": "1.25rem",
+            "space-xl": "1.75rem",
+            "gutter": "1rem",
+            "space-lg": "1.25rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Hanken Grotesk"],
+            "body-md": ["Hanken Grotesk"],
+            "headline-md": ["Space Grotesk"],
+            "label-lg": ["Hanken Grotesk"],
+            "headline-sm": ["Space Grotesk"],
+            "display-lg": ["Space Grotesk"],
+            "headline-lg": ["Space Grotesk"],
+            "title-md": ["Hanken Grotesk"],
+            "body-sm": ["Hanken Grotesk"],
+            "body-lg": ["Hanken Grotesk"],
+            "label-md": ["Hanken Grotesk"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    /* Hide scrollbar for seamless mobile aesthetic */
+    ::-webkit-scrollbar {
+      display: none;
+    }
+    * {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased flex justify-center items-center min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+<!-- Android Viewport Frame 412x915 -->
+<main class="w-[412px] h-[915px] bg-background relative flex flex-col justify-between overflow-hidden shadow-2xl border border-outline-variant/20">
+<!-- Ambient Subtle Background Glow Behind Primary Actions -->
+<div class="absolute -top-20 -right-20 w-64 h-64 bg-primary-container/5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-secondary/5 rounded-full blur-[100px] pointer-events-none"></div>
+<!-- Header & Progress Section -->
+<header class="pt-space-md px-margin z-10">
+<!-- Status bar placeholder / spacer -->
+<div class="h-6 flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm mb-2 opacity-70">
+<span>09:41</span>
+<div class="flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span>
+<span class="material-symbols-outlined text-[14px]">wifi</span>
+<span class="material-symbols-outlined text-[14px]">battery_full</span>
+</div>
+</div>
+<!-- Stepper and Skip Control -->
+<div class="flex items-center justify-between mt-space-xs mb-space-sm">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center space-x-1.5">
+<!-- 4 Step segments: 3 filled mint, 1 unfulfilled -->
+<div class="w-8 h-1.5 rounded-full bg-primary-container"></div>
+<div class="w-8 h-1.5 rounded-full bg-primary-container"></div>
+<div class="w-8 h-1.5 rounded-full bg-primary-container"></div>
+<div class="w-8 h-1.5 rounded-full bg-surface-variant"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant tracking-wider uppercase">Step 3 of 4</span>
+</div>
+<button class="px-space-md py-1.5 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container active:scale-95 transition-all duration-150 font-label-lg text-label-lg" type="button">
+          Skip
+        </button>
+</div>
+<!-- Headline & Subtitle -->
+<div class="mt-space-md">
+<h1 class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">
+          Turn on Accessibility
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-snug">
+          Required only to detect when a short video is active on screen.
+        </p>
+</div>
+</header>
+<!-- Scrollable Content Canvas -->
+<div class="flex-1 overflow-y-auto px-margin py-space-sm space-y-space-md z-10">
+<!-- Card 1: Prominent Disclosure -->
+<section class="bg-surface-container-low border border-outline-variant/30 rounded-[20dp] p-space-md relative overflow-hidden">
+<!-- Glow indicator subtle accent -->
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-container/10 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-center space-x-3 mb-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest border border-outline-variant/40 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[22px]" data-icon="visibility">visibility</span>
+</div>
+<div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold tracking-tight">Prominent Disclosure</h2>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> User Protection Shield
+            </span>
+</div>
+</div>
+<ul class="space-y-space-sm font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start space-x-2.5">
+<span class="material-symbols-outlined text-primary-container text-[16px] mt-0.5 shrink-0" data-icon="check_circle">check_circle</span>
+<span>Reads screen view IDs and scroll events to determine if Reels/Shorts player is open.</span>
+</li>
+<li class="flex items-start space-x-2.5">
+<span class="material-symbols-outlined text-primary-container text-[16px] mt-0.5 shrink-0" data-icon="check_circle">check_circle</span>
+<span>Never reads chat, text inputs, user profiles, or camera.</span>
+</li>
+<li class="flex items-start space-x-2.5">
+<span class="material-symbols-outlined text-primary-container text-[16px] mt-0.5 shrink-0" data-icon="check_circle">check_circle</span>
+<span>Does not transmit any information outside your device.</span>
+</li>
+<li class="flex items-start space-x-2.5">
+<span class="material-symbols-outlined text-primary-container text-[16px] mt-0.5 shrink-0" data-icon="check_circle">check_circle</span>
+<span>Can be paused or revoked at any time in Settings.</span>
+</li>
+</ul>
+</section>
+<!-- Card 2: Android 13+ Restricted Setting Guide -->
+<section class="bg-surface-container-low border border-outline-variant/30 rounded-[20dp] p-space-md space-y-space-sm relative">
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center space-x-1.5 bg-surface-container-lowest px-2.5 py-1 rounded-full border border-outline-variant/40">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary font-medium tracking-wide">Android 13+ Setup Guide</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[18px]" data-icon="security_update_good">security_update_good</span>
+</div>
+<!-- 4 Numbered Steps -->
+<ol class="space-y-2.5 pt-1">
+<li class="flex items-start space-x-3 text-body-sm font-body-sm text-on-surface">
+<span class="flex-shrink-0 w-5 h-5 rounded-full bg-surface-variant border border-outline-variant/50 text-secondary font-label-sm text-[11px] flex items-center justify-center font-bold">1</span>
+<span class="pt-0.5 leading-snug">Tap <strong class="text-on-surface font-semibold">'ReelGuard'</strong> in Accessibility and press OK.</span>
+</li>
+<li class="flex items-start space-x-3 text-body-sm font-body-sm text-on-surface">
+<span class="flex-shrink-0 w-5 h-5 rounded-full bg-surface-variant border border-outline-variant/50 text-secondary font-label-sm text-[11px] flex items-center justify-center font-bold">2</span>
+<span class="pt-0.5 leading-snug">Open App Info (or long press app icon).</span>
+</li>
+<li class="flex items-start space-x-3 text-body-sm font-body-sm text-on-surface">
+<span class="flex-shrink-0 w-5 h-5 rounded-full bg-surface-variant border border-outline-variant/50 text-secondary font-label-sm text-[11px] flex items-center justify-center font-bold">3</span>
+<span class="pt-0.5 leading-snug">Tap top-right 3-dot menu &gt; <strong class="text-on-surface font-semibold">'Allow restricted settings'</strong>.</span>
+</li>
+<li class="flex items-start space-x-3 text-body-sm font-body-sm text-on-surface">
+<span class="flex-shrink-0 w-5 h-5 rounded-full bg-surface-variant border border-outline-variant/50 text-secondary font-label-sm text-[11px] flex items-center justify-center font-bold">4</span>
+<span class="pt-0.5 leading-snug">Return here and turn the service ON.</span>
+</li>
+</ol>
+<!-- OEM Hint Badge -->
+<div class="mt-space-sm p-2.5 bg-surface-container rounded-xl border border-outline-variant/30 flex items-start space-x-2 text-on-surface-variant font-body-sm text-[11px] leading-relaxed">
+<span class="text-[14px] shrink-0 mt-0.5">💡</span>
+<div>
+<span class="text-on-surface font-medium">On Samsung:</span> look under "Installed apps".<br/>
+<span class="text-on-surface font-medium">On Xiaomi/Oppo/Vivo:</span> look under "Downloaded services".
+          </div>
+</div>
+</section>
+</div>
+<!-- Action Canvas (Bottom Buttons) -->
+<footer class="p-margin pt-space-xs pb-space-lg flex flex-col space-y-space-sm z-20 bg-background/95 backdrop-blur-md border-t border-outline-variant/10">
+<!-- Primary Mint Button -->
+<button class="w-full h-[52px] bg-primary-container text-on-surface-variant text-[#0A0E14] font-label-lg text-label-lg font-bold rounded-full flex items-center justify-center space-x-2 active:opacity-85 transition-opacity shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="open_in_new">open_in_new</span>
+<span>Open Accessibility Settings</span>
+</button>
+<!-- Secondary Tonal Button -->
+<button class="w-full h-[48px] bg-surface-container-high border border-outline-variant/40 text-on-surface font-label-lg text-label-lg rounded-xl flex items-center justify-center space-x-1.5 active:bg-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant" data-icon="refresh">refresh</span>
+<span>Check Again</span>
+</button>
+<!-- Android Home Bar Spacer -->
+<div class="w-32 h-1 bg-surface-variant rounded-full mx-auto mt-2 opacity-50"></div>
+</footer>
+</main>
+<!-- Interactive Check Trigger Micro-interaction -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const checkAgainBtn = document.querySelectorAll('button')[2];
+      if (checkAgainBtn) {
+        checkAgainBtn.addEventListener('click', () => {
+          const originalText = checkAgainBtn.innerHTML;
+          checkAgainBtn.innerHTML = `
+            <span class="material-symbols-outlined animate-spin text-[18px]" data-icon="sync">sync</span>
+            <span>Verifying permissions...</span>
+          `;
+          setTimeout(() => {
+            checkAgainBtn.innerHTML = originalText;
+          }, 1200);
+        });
+      }
+    });
+  </script>
+</body></html>

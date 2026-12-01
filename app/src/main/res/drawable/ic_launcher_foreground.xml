@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Mint shield silhouette inside 66dp safe zone -->
+    <path
+        android:fillColor="#2EE6A6"
+        android:pathData="M54,23 L78,32 V51 C78,66.5 67.8,79.8 54,85 C40.2,79.8 30,66.5 30,51 V32 Z" />
+    <!-- Subtle inner shield highlight -->
+    <path
+        android:fillColor="#80FFC7"
+        android:fillAlpha="0.22"
+        android:pathData="M54,26.5 L74,34 V51 C74,64.2 65.4,75.6 54,80.2 V26.5 Z" />
+    <!-- Play triangle cutout -->
+    <path
+        android:fillColor="#081421"
+        android:pathData="M47,42 L66,53 L47,64 Z" />
+</vector>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ReelGuard - Floating Pill Overlay Close-Up</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "background": "#081421",
+            "surface": "#111722",
+            "surface-container-lowest": "#040f1c",
+            "surface-container-low": "#101c2a",
+            "surface-container": "#15202e",
+            "surface-container-high": "#1f2b39",
+            "surface-container-highest": "#2a3644",
+            "on-surface": "#d7e3f6",
+            "on-surface-variant": "#bacabf",
+            "outline": "#263042",
+            "outline-variant": "#3b4a42",
+            "primary": "#2ee6a6",
+            "on-primary": "#003825",
+            "secondary": "#38bdf8",
+            "on-secondary": "#00354a",
+            "tertiary": "#ffb547",
+            "on-tertiary": "#452b00",
+            "error": "#ff6b6b",
+            "on-error": "#690005"
+          },
+          fontFamily: {
+            sans: ['Hanken Grotesk', 'sans-serif'],
+            mono: ['Space Grotesk', 'monospace']
+          }
+        }
+      }
+    }
+</script>
+<style>
+  body { font-family: 'Hanken Grotesk', sans-serif; background-color: #040f1c; color: #d7e3f6; }
+  .space-grotesk { font-family: 'Space Grotesk', monospace; }
+</style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+<!-- 412x915 Mobile Viewport Frame -->
+<div class="w-[412px] h-[915px] bg-[#081421] rounded-[36px] border border-[#263042] shadow-2xl flex flex-col overflow-hidden relative">
+
+  <!-- Status Bar -->
+  <div class="px-6 pt-3 pb-2 flex justify-between items-center text-xs text-[#bacabf] bg-[#081421] z-20">
+    <span class="font-semibold space-grotesk">09:41</span>
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span>
+      <span class="material-symbols-outlined text-[14px]">wifi</span>
+      <span class="material-symbols-outlined text-[14px]">battery_full</span>
+    </div>
+  </div>
+
+  <!-- Header Title Bar -->
+  <div class="px-5 py-3 bg-[#15202e] border-b border-[#263042] flex items-center justify-between z-20">
+    <div>
+      <h1 class="text-base font-bold text-[#d7e3f6] space-grotesk">Floating Pill Overlay</h1>
+      <p class="text-xs text-[#bacabf]">Close-up top center status pill on vertical video feed</p>
+    </div>
+    <span class="px-2.5 py-1 rounded-full bg-[#1f2b39] text-[#2ee6a6] text-[10px] font-bold tracking-wider">LIVE DEMO</span>
+  </div>
+
+  <!-- Vertical Video Player Container (Reels / Shorts / TikTok Simulator) -->
+  <div class="flex-1 relative bg-gradient-to-b from-[#0f1a2a] via-[#08101a] to-[#050b12] flex flex-col justify-between overflow-hidden">
+
+    <!-- FLOATING PILL OVERLAY (TOP CENTER) -->
+    <div class="absolute top-4 left-1/2 -translate-x-1/2 z-30 transition-all duration-300" id="pillOverlay">
+      <div class="bg-[#081421]/95 backdrop-blur-md px-4 py-2 rounded-full border border-[#263042] shadow-lg flex items-center gap-2.5">
+        <!-- Progress Ring SVG -->
+        <div class="relative w-4 h-4 flex items-center justify-center" id="pillRingContainer">
+          <svg class="w-4 h-4 transform -rotate-90" viewBox="0 0 36 36">
+            <path class="text-[#263042]" stroke-width="4" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+            <path id="pillArc" class="text-[#2ee6a6] transition-all duration-300" stroke-dasharray="40, 100" stroke-width="4" stroke-linecap="round" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+          </svg>
+        </div>
+        <!-- Pill Text -->
+        <span id="pillText" class="text-xs font-bold text-[#d7e3f6] space-grotesk tracking-wide">12 / 30</span>
+      </div>
+    </div>
+
+    <!-- Video Ambient Content Visualization -->
+    <div class="absolute inset-0 flex items-center justify-center opacity-30 pointer-events-none">
+      <div class="w-72 h-72 rounded-full bg-[#1b2a3d] blur-3xl"></div>
+    </div>
+
+    <!-- Video Bottom Overlay (Caption, Music, Profile) -->
+    <div class="mt-auto p-5 z-10 flex items-end justify-between">
+      <div class="max-w-[70%] space-y-2">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#1f2b39]/80 backdrop-blur-sm border border-[#263042]">
+          <span class="w-2 h-2 rounded-full bg-[#2ee6a6]"></span>
+          <span class="text-xs font-bold text-[#d7e3f6]">@focus_creator</span>
+        </div>
+        <p class="text-xs text-[#d7e3f6]/90 leading-relaxed">Designing intentional friction for digital wellness and habitual self-regulation. #reelguard</p>
+        <div class="flex items-center gap-1.5 text-xs text-[#bacabf]">
+          <span class="material-symbols-outlined text-sm">music_note</span>
+          <span>Original Audio - Ambient Sanctuary</span>
+        </div>
+      </div>
+
+      <!-- Side Reaction Buttons -->
+      <div class="flex flex-col items-center gap-4 text-xs">
+        <div class="flex flex-col items-center">
+          <button class="w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm flex items-center justify-center border border-[#263042] text-[#d7e3f6]">
+            <span class="material-symbols-outlined text-xl text-[#ff6b6b]">favorite</span>
+          </button>
+          <span class="text-[11px] mt-1 text-[#d7e3f6]">14.2k</span>
+        </div>
+        <div class="flex flex-col items-center">
+          <button class="w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm flex items-center justify-center border border-[#263042] text-[#d7e3f6]">
+            <span class="material-symbols-outlined text-xl">chat</span>
+          </button>
+          <span class="text-[11px] mt-1 text-[#d7e3f6]">342</span>
+        </div>
+        <div class="flex flex-col items-center">
+          <button class="w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm flex items-center justify-center border border-[#263042] text-[#d7e3f6]">
+            <span class="material-symbols-outlined text-xl">share</span>
+          </button>
+          <span class="text-[11px] mt-1 text-[#d7e3f6]">1.1k</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom State Switcher Bar (5 Required States) -->
+  <div class="p-4 bg-[#15202e] border-t border-[#263042] z-20">
+    <div class="text-[10px] font-bold text-[#bacabf] tracking-widest uppercase mb-2">Switch Overlay State (5 Modes):</div>
+    <div class="grid grid-cols-5 gap-1 text-[11px]">
+      <button onclick="setState('mint')" id="btn-mint" class="py-2 rounded-lg bg-[#2ee6a6] text-[#003825] font-bold text-center">Mint</button>
+      <button onclick="setState('amber')" id="btn-amber" class="py-2 rounded-lg bg-[#1f2b39] text-[#d7e3f6] font-medium text-center">Amber</button>
+      <button onclick="setState('red')" id="btn-red" class="py-2 rounded-lg bg-[#1f2b39] text-[#d7e3f6] font-medium text-center">Red</button>
+      <button onclick="setState('time')" id="btn-time" class="py-2 rounded-lg bg-[#1f2b39] text-[#d7e3f6] font-medium text-center">Time</button>
+      <button onclick="setState('chat')" id="btn-chat" class="py-2 rounded-lg bg-[#1f2b39] text-[#d7e3f6] font-medium text-center">Chat</button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function setState(state) {
+    const states = ['mint', 'amber', 'red', 'time', 'chat'];
+    states.forEach(s => {
+      const btn = document.getElementById('btn-' + s);
+      if (s === state) {
+        btn.className = "py-2 rounded-lg bg-[#2ee6a6] text-[#003825] font-bold text-center";
+      } else {
+        btn.className = "py-2 rounded-lg bg-[#1f2b39] text-[#d7e3f6] font-medium text-center";
+      }
+    });
+
+    const pillText = document.getElementById('pillText');
+    const pillArc = document.getElementById('pillArc');
+    const ringContainer = document.getElementById('pillRingContainer');
+
+    if (state === 'mint') {
+      ringContainer.innerHTML = `
+        <svg class="w-4 h-4 transform -rotate-90" viewBox="0 0 36 36">
+          <path class="text-[#263042]" stroke-width="4" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+          <path class="text-[#2ee6a6]" stroke-dasharray="40, 100" stroke-width="4" stroke-linecap="round" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+        </svg>`;
+      pillText.textContent = "12 / 30";
+    } else if (state === 'amber') {
+      ringContainer.innerHTML = `
+        <svg class="w-4 h-4 transform -rotate-90" viewBox="0 0 36 36">
+          <path class="text-[#263042]" stroke-width="4" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+          <path class="text-[#ffb547]" stroke-dasharray="83, 100" stroke-width="4" stroke-linecap="round" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+        </svg>`;
+      pillText.textContent = "25 / 30";
+    } else if (state === 'red') {
+      ringContainer.innerHTML = `
+        <svg class="w-4 h-4 transform -rotate-90" viewBox="0 0 36 36">
+          <path class="text-[#263042]" stroke-width="4" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+          <path class="text-[#ff6b6b]" stroke-dasharray="100, 100" stroke-width="4" stroke-linecap="round" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+        </svg>`;
+      pillText.textContent = "30 / 30";
+    } else if (state === 'time') {
+      ringContainer.innerHTML = `<span class="material-symbols-outlined text-sm text-[#38bdf8]">timer</span>`;
+      pillText.textContent = "12/30 · 08:20 left";
+    } else if (state === 'chat') {
+      ringContainer.innerHTML = `<span class="material-symbols-outlined text-sm text-[#2ee6a6]">chat_bubble</span>`;
+      pillText.textContent = "Chat 04:32";
+    }
+  }
+</script>
+
+</body>
+</html>

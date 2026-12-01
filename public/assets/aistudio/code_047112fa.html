@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ReelGuard - Solve Math Screen</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "background": "#081421",
+            "surface": "#111722",
+            "surface-container": "#15202e",
+            "surface-container-high": "#1f2b39",
+            "surface-container-highest": "#2a3644",
+            "on-surface": "#d7e3f6",
+            "on-surface-variant": "#bacabf",
+            "outline": "#263042",
+            "primary": "#2ee6a6",
+            "on-primary": "#003825",
+            "error": "#ff6b6b"
+          },
+          fontFamily: {
+            sans: ['Hanken Grotesk', 'sans-serif'],
+            mono: ['Space Grotesk', 'monospace']
+          }
+        }
+      }
+    }
+</script>
+<style>
+  body { font-family: 'Hanken Grotesk', sans-serif; background-color: #040f1c; color: #d7e3f6; }
+  .space-grotesk { font-family: 'Space Grotesk', monospace; }
+</style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+<!-- 412x915 Mobile Viewport Frame -->
+<div class="w-[412px] h-[915px] bg-[#081421] rounded-[36px] border border-[#263042] shadow-2xl flex flex-col justify-between overflow-hidden relative p-5">
+
+  <!-- Status Bar -->
+  <div class="flex justify-between items-center text-xs text-[#bacabf] pt-1 pb-2">
+    <span class="font-semibold space-grotesk">10:22</span>
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span>
+      <span class="material-symbols-outlined text-[14px]">wifi</span>
+      <span class="material-symbols-outlined text-[14px]">battery_full</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <div class="flex items-center gap-3 py-1">
+    <button class="w-9 h-9 rounded-full bg-[#15202e] border border-[#263042] flex items-center justify-center text-[#d7e3f6]">
+      <span class="material-symbols-outlined text-lg">arrow_back</span>
+    </button>
+    <div>
+      <h2 class="text-sm font-bold text-[#d7e3f6] space-grotesk">Solve Math Challenge</h2>
+      <p class="text-[11px] text-[#bacabf]">Earn +5 Reels by focusing your mind</p>
+    </div>
+  </div>
+
+  <!-- Demo State Switcher -->
+  <div class="bg-[#15202e] p-1.5 rounded-xl border border-[#263042] grid grid-cols-3 gap-1 text-[11px] my-2">
+    <button onclick="setMathState('input')" id="state-input" class="py-1.5 rounded-lg bg-[#2ee6a6] text-[#003825] font-bold text-center">Standard</button>
+    <button onclick="setMathState('wrong')" id="state-wrong" class="py-1.5 rounded-lg bg-[#1f2b39] text-[#d7e3f6] font-medium text-center">Wrong State</button>
+    <button onclick="setMathState('success')" id="state-success" class="py-1.5 rounded-lg bg-[#1f2b39] text-[#d7e3f6] font-medium text-center">Success State</button>
+  </div>
+
+  <!-- MAIN CHALLENGE AREA -->
+  <div id="challengeView" class="flex-1 flex flex-col justify-between py-2">
+
+    <!-- Question Progress Header -->
+    <div class="flex justify-between items-center px-1">
+      <span class="text-xs font-bold text-[#2ee6a6] space-grotesk">Question 1 of 3</span>
+      <div class="flex gap-1.5">
+        <div class="w-8 h-1.5 rounded-full bg-[#2ee6a6]"></div>
+        <div class="w-8 h-1.5 rounded-full bg-[#2a3644]"></div>
+        <div class="w-8 h-1.5 rounded-full bg-[#2a3644]"></div>
+      </div>
+    </div>
+
+    <!-- Equation Card -->
+    <div id="equationCard" class="bg-[#15202e] rounded-2xl border border-[#263042] p-6 text-center my-3 transition-colors">
+      <div class="text-4xl font-bold text-[#d7e3f6] space-grotesk tracking-widest mb-4">14 + 27 = ?</div>
+
+      <!-- Input Display Box -->
+      <div id="inputBox" class="w-36 h-14 mx-auto rounded-xl bg-[#1f2b39] border-2 border-[#2ee6a6] flex items-center justify-center text-2xl font-bold space-grotesk text-[#d7e3f6]">
+        <span id="inputDisplay"></span>
+      </div>
+
+      <!-- Error Alert Message -->
+      <div id="errorMessage" class="hidden mt-3 flex items-center justify-center gap-1.5 text-xs font-bold text-[#ff6b6b]">
+        <span class="material-symbols-outlined text-sm">error</span>
+        <span>Incorrect answer. Try again!</span>
+      </div>
+    </div>
+
+    <!-- Custom Keypad -->
+    <div class="space-y-2 pt-2">
+      <div class="grid grid-cols-3 gap-2">
+        <button onclick="keyInput('1')" class="h-13 py-3 rounded-xl bg-[#1f2b39] border border-[#263042] text-xl font-bold space-grotesk text-[#d7e3f6] active:bg-[#2a3644]">1</button>
+        <button onclick="keyInput('2')" class="h-13 py-3 rounded-xl bg-[#1f2b39] border border-[#263042] text-xl font-bold space-grotesk text-[#d7e3f6] active:bg-[#2a3644]">2</button>
+        <button onclick="keyInput('3')" class="h-13 py-3 rounded-xl bg-[#1f2b39] border border-[#263042] text-xl font-bold space-grotesk text-[#d7e3f6] active:bg-[#2a3644]">3</button>
+      </div>
+      <div class="grid grid-cols-3 gap-2">
+        <button onclick="keyInput('4')" class="h-13 py-3 rounded-xl bg-[#1f2b39] border border-[#263042] text-xl font-bold space-grotesk text-[#d7e3f6] active:bg-[#2a3644]">4</button>
+        <button onclick="keyInput('5')" class="h-13 py-3 rounded-xl bg-[#1f2b39] border border-[#263042] text-xl font-bold space-grotesk text-[#d7e3f6] active:bg-[#2a3644]">5</button>
+        <button onclick="keyInput('6')" class="h-13 py-3 rounded-xl bg-[#1f2b39] border border-[#263042] text-xl font-bold space-grotesk text-[#d7e3f6] active:bg-[#2a3644]">6</button>
+      </div>
+      <div class="grid grid-cols-3 gap-2">
+        <button onclick="keyInput('7')" class="h-13 py-3 rounded-xl bg-[#1f2b39] border border-[#263042] text-xl font-bold space-grotesk text-[#d7e3f6] active:bg-[#2a3644]">7</button>
+        <button onclick="keyInput('8')" class="h-13 py-3 rounded-xl bg-[#1f2b39] border border-[#263042] text-xl font-bold space-grotesk text-[#d7e3f6] active:bg-[#2a3644]">8</button>
+        <button onclick="keyInput('9')" class="h-13 py-3 rounded-xl bg-[#1f2b39] border border-[#263042] text-xl font-bold space-grotesk text-[#d7e3f6] active:bg-[#2a3644]">9</button>
+      </div>
+      <div class="grid grid-cols-3 gap-2">
+        <button onclick="keyBack()" class="h-13 py-3 rounded-xl bg-[#2a3644] border border-[#263042] flex items-center justify-center text-[#d7e3f6] active:bg-[#1f2b39]">
+          <span class="material-symbols-outlined">backspace</span>
+        </button>
+        <button onclick="keyInput('0')" class="h-13 py-3 rounded-xl bg-[#1f2b39] border border-[#263042] text-xl font-bold space-grotesk text-[#d7e3f6] active:bg-[#2a3644]">0</button>
+        <button onclick="keySubmit()" class="h-13 py-3 rounded-xl bg-[#2ee6a6] text-[#003825] flex items-center justify-center font-bold active:opacity-90">
+          <span class="material-symbols-outlined text-2xl">check</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUCCESS VIEW (HIDDEN INITIALLY) -->
+  <div id="successView" class="hidden flex-1 flex flex-col items-center justify-center text-center space-y-6">
+    <div class="w-24 h-24 rounded-full bg-[#2ee6a6]/15 border-2 border-[#2ee6a6] flex items-center justify-center relative">
+      <span class="material-symbols-outlined text-5xl text-[#2ee6a6]">shield</span>
+      <span class="material-symbols-outlined text-xl text-[#003825] absolute">check</span>
+    </div>
+    <div class="space-y-2">
+      <h1 class="text-2xl font-bold text-[#2ee6a6] space-grotesk">+5 Reels Unlocked!</h1>
+      <p class="text-sm text-[#bacabf] max-w-[80%] mx-auto">Great job engaging your conscious mind. Use your extra reels wisely!</p>
+    </div>
+    <button onclick="setMathState('input')" class="w-full py-3.5 px-5 rounded-full bg-[#2ee6a6] text-[#003825] font-bold text-sm">
+      Continue to Feed
+    </button>
+  </div>
+
+</div>
+
+<script>
+  let currentInput = "";
+  const display = document.getElementById('inputDisplay');
+  const errorMsg = document.getElementById('errorMessage');
+  const inputBox = document.getElementById('inputBox');
+  const eqCard = document.getElementById('equationCard');
+
+  function keyInput(val) {
+    if (currentInput.length < 3) {
+      currentInput += val;
+      display.textContent = currentInput;
+    }
+  }
+
+  function keyBack() {
+    currentInput = currentInput.slice(0, -1);
+    display.textContent = currentInput;
+    setMathState('input');
+  }
+
+  function keySubmit() {
+    if (currentInput === "41") {
+      setMathState('success');
+    } else {
+      setMathState('wrong');
+    }
+  }
+
+  function setMathState(state) {
+    ['input', 'wrong', 'success'].forEach(s => {
+      document.getElementById('state-' + s).className = (s === state)
+        ? "py-1.5 rounded-lg bg-[#2ee6a6] text-[#003825] font-bold text-center"
+        : "py-1.5 rounded-lg bg-[#1f2b39] text-[#d7e3f6] font-medium text-center";
+    });
+
+    const challengeView = document.getElementById('challengeView');
+    const successView = document.getElementById('successView');
+
+    if (state === 'success') {
+      challengeView.classList.add('hidden');
+      successView.classList.remove('hidden');
+    } else {
+      challengeView.classList.remove('hidden');
+      successView.classList.add('hidden');
+      if (state === 'wrong') {
+        currentInput = "38";
+        display.textContent = "38";
+        errorMsg.classList.remove('hidden');
+        inputBox.className = "w-36 h-14 mx-auto rounded-xl bg-[#1f2b39] border-2 border-[#ff6b6b] flex items-center justify-center text-2xl font-bold space-grotesk text-[#ff6b6b]";
+        eqCard.className = "bg-[#15202e] rounded-2xl border border-[#ff6b6b] p-6 text-center my-3 transition-colors";
+      } else {
+        currentInput = "";
+        display.textContent = "";
+        errorMsg.classList.add('hidden');
+        inputBox.className = "w-36 h-14 mx-auto rounded-xl bg-[#1f2b39] border-2 border-[#2ee6a6] flex items-center justify-center text-2xl font-bold space-grotesk text-[#d7e3f6]";
+        eqCard.className = "bg-[#15202e] rounded-2xl border border-[#263042] p-6 text-center my-3 transition-colors";
+      }
+    }
+  }
+</script>
+
+</body>
+</html>

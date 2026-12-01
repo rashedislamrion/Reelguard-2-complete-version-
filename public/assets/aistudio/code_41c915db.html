@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=412, height=915, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>ReelGuard Onboarding - Battery &amp; Auto-Start</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#bacabf",
+            "secondary": "#7bd0ff",
+            "tertiary-fixed": "#ffddb4",
+            "tertiary-fixed-dim": "#ffb955",
+            "surface-bright": "#2e3a48",
+            "on-primary-container": "#006244",
+            "surface-container": "#15202e",
+            "on-primary-fixed-variant": "#005137",
+            "surface-tint": "#23e1a1",
+            "inverse-surface": "#d7e3f6",
+            "on-tertiary-fixed": "#291800",
+            "surface-variant": "#2a3644",
+            "on-surface": "#d7e3f6",
+            "inverse-on-surface": "#26313f",
+            "tertiary-container": "#ffc069",
+            "surface-container-highest": "#2a3644",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-tertiary": "#452b00",
+            "surface-container-lowest": "#040f1c",
+            "on-tertiary-container": "#774d00",
+            "primary-container": "#2ee6a6",
+            "on-error": "#690005",
+            "outline-variant": "#3b4a42",
+            "tertiary": "#ffe3c3",
+            "on-secondary-container": "#00374d",
+            "on-secondary": "#00354a",
+            "surface-container-low": "#101c2a",
+            "background": "#081421",
+            "on-background": "#d7e3f6",
+            "error-container": "#93000a",
+            "surface": "#081421",
+            "error": "#ffb4ab",
+            "primary-fixed-dim": "#23e1a1",
+            "on-primary": "#003825",
+            "primary-fixed": "#52febc",
+            "outline": "#85948a",
+            "on-secondary-fixed": "#001e2c",
+            "secondary-fixed-dim": "#7bd0ff",
+            "inverse-primary": "#006c4b",
+            "on-error-container": "#ffdad6",
+            "primary": "#80ffc7",
+            "surface-dim": "#081421",
+            "secondary-fixed": "#c4e7ff",
+            "on-tertiary-fixed-variant": "#633f00",
+            "surface-container-high": "#1f2b39",
+            "secondary-container": "#00a6e0",
+            "on-primary-fixed": "#002114"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "margin": "1.25rem",
+            "space-xl": "1.75rem",
+            "gutter": "1rem",
+            "space-lg": "1.25rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Hanken Grotesk"],
+            "body-md": ["Hanken Grotesk"],
+            "headline-md": ["Space Grotesk"],
+            "label-lg": ["Hanken Grotesk"],
+            "headline-sm": ["Space Grotesk"],
+            "display-lg": ["Space Grotesk"],
+            "headline-lg": ["Space Grotesk"],
+            "title-md": ["Hanken Grotesk"],
+            "body-sm": ["Hanken Grotesk"],
+            "body-lg": ["Hanken Grotesk"],
+            "label-md": ["Hanken Grotesk"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500"}],
+            "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+            "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+            "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700"}],
+            "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+            "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+            "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+            "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    /* Custom scrollbar suppression for tactile phone canvas */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased flex justify-center items-center min-h-screen selection:bg-primary selection:text-on-primary">
+<!-- Android Viewport Wrapper 412 x 915 standard -->
+<main class="w-[412px] h-[915px] max-w-[412px] max-h-[915px] bg-background flex flex-col justify-between overflow-hidden relative shadow-2xl">
+<!-- Top Floating Ambient Glow (Bio-luminescent focus) -->
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 w-64 h-32 bg-primary/10 rounded-full blur-[48px] pointer-events-none"></div>
+<!-- Scrollable Content Canvas -->
+<div class="flex-1 overflow-y-auto no-scrollbar px-margin pt-space-md pb-space-lg flex flex-col gap-space-lg z-10">
+<!-- Top Bar: Progress Indicator & Skip Action -->
+<header class="flex items-center justify-between gap-space-md pt-space-xs">
+<div class="flex-1 flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span class="tracking-wider uppercase">Step 4 of 4</span>
+<span class="text-primary font-medium tracking-normal">Setup Complete</span>
+</div>
+<!-- 4 Progress Segments (all active mint for Step 4) -->
+<div class="grid grid-cols-4 gap-1.5 h-1.5 w-full">
+<div class="h-full rounded-full bg-primary-container"></div>
+<div class="h-full rounded-full bg-primary-container"></div>
+<div class="h-full rounded-full bg-primary-container"></div>
+<div class="h-full rounded-full bg-primary-container shadow-[0_0_8px_rgba(46,230,166,0.3)]"></div>
+</div>
+</div>
+<button class="px-space-sm py-1 rounded-full text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors active:opacity-75 focus:outline-none" type="button">
+          Skip
+        </button>
+</header>
+<!-- Headline & Subtitle Anchor -->
+<section class="flex flex-col gap-space-xs">
+<h1 class="text-headline-md font-headline-md text-on-surface tracking-tight">
+          Keep ReelGuard running
+        </h1>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
+          Prevent Android aggressive battery savers from killing the background reels counter.
+        </p>
+</section>
+<!-- Card 1: Battery & Auto-Start Configuration -->
+<section class="bg-surface-container border border-outline-variant/40 rounded-[20px] p-space-md flex flex-col gap-space-md relative overflow-hidden">
+<!-- Subtle backplate accent glow -->
+<div class="absolute -right-10 -bottom-10 w-32 h-32 bg-primary/5 rounded-full blur-[24px] pointer-events-none"></div>
+<!-- Card Header -->
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant/40 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">battery_saver</span>
+</div>
+<div class="flex flex-col">
+<h2 class="text-title-md font-title-md text-on-surface">
+              Auto-Start &amp; Battery Optimization
+            </h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5 leading-snug">
+              OEM systems kill background accessibility services when idle. Whitelist ReelGuard to ensure accurate counting.
+            </p>
+</div>
+</div>
+<!-- OEM Brand Specific Chips (Horizontal scroll) -->
+<div class="flex flex-col gap-space-xs pt-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Select Your Device Brand</span>
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 -mx-1 px-1" id="brand-selector">
+<button class="brand-chip active flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary/10 border border-primary text-primary text-label-sm font-label-sm shrink-0 transition-all" data-brand="xiaomi" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+              Xiaomi (MIUI/HyperOS)
+            </button>
+<button class="brand-chip flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant hover:text-on-surface text-label-sm font-label-sm shrink-0 transition-all" data-brand="samsung" type="button">
+              Samsung (OneUI)
+            </button>
+<button class="brand-chip flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant hover:text-on-surface text-label-sm font-label-sm shrink-0 transition-all" data-brand="oppo" type="button">
+              Oppo / Realme
+            </button>
+<button class="brand-chip flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant hover:text-on-surface text-label-sm font-label-sm shrink-0 transition-all" data-brand="vivo" type="button">
+              Vivo
+            </button>
+<button class="brand-chip flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant hover:text-on-surface text-label-sm font-label-sm shrink-0 transition-all" data-brand="huawei" type="button">
+              Huawei
+            </button>
+<button class="brand-chip flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant hover:text-on-surface text-label-sm font-label-sm shrink-0 transition-all" data-brand="infinix" type="button">
+              Infinix / Tecno
+            </button>
+</div>
+</div>
+<!-- Dynamic Brand Setup Instructions Box -->
+<div class="bg-surface-container-low border border-outline-variant/30 rounded-xl p-space-sm flex flex-col gap-2" id="instruction-box">
+<div class="flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[15px]">tune</span>
+<span>Recommended Procedure</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface pl-5 border-l-2 border-primary-container leading-relaxed" id="instruction-text">
+            Allow autostart in <span class="text-primary font-medium">Security</span> &gt; <span class="text-primary font-medium">Battery Saver</span> &gt; Choose <span class="text-primary font-medium">No restrictions</span>.
+          </p>
+</div>
+<!-- In-card Secondary Action -->
+<button class="w-full h-11 bg-surface-container-high border border-outline-variant/50 hover:border-primary/40 rounded-xl text-on-surface text-label-lg font-label-lg flex items-center justify-center gap-2 active:opacity-85 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">open_in_new</span>
+          Open Auto-Start Settings
+        </button>
+</section>
+<!-- Card 2: Notification Permission (RAM retention) -->
+<section class="bg-surface-container border border-outline-variant/40 rounded-[20px] p-space-md flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant/40 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">notifications_active</span>
+</div>
+<div class="flex flex-col">
+<h2 class="text-title-md font-title-md text-on-surface">
+                Foreground Service Notification
+              </h2>
+<span class="text-label-sm font-label-sm text-secondary font-medium tracking-wide">
+                Android 13+ Recommended
+              </span>
+</div>
+</div>
+<!-- Functional Custom Switch -->
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer" id="notification-toggle" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-background after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-background after:border-background after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+          Shows an ongoing subtle notification to keep service alive in RAM without battery draining wake-locks.
+        </p>
+<!-- Live Telemetry Pill Status -->
+<div class="flex items-center gap-2 mt-1 px-3 py-1.5 bg-surface-container-low border border-outline-variant/30 rounded-full w-fit">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Low Memory Killer Exemption Active</span>
+</div>
+</section>
+</div>
+<!-- Bottom Fixed Action Area (Without global shell navigation) -->
+<footer class="p-margin bg-background/95 backdrop-blur-md border-t border-outline-variant/20 flex flex-col gap-space-sm z-20">
+<!-- Primary Action: Start ReelGuard -->
+<button class="w-full h-[52px] bg-primary-container text-on-primary-fixed font-label-lg text-label-lg font-bold rounded-full flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(46,230,166,0.2)] active:opacity-85 transition-transform duration-150 active:scale-[0.99] focus:outline-none" type="button">
+<span>Start ReelGuard</span>
+<span class="material-symbols-outlined text-[20px] font-bold">arrow_forward</span>
+</button>
+<!-- Safety Check Status Badge / Micro-indicator -->
+<div class="flex items-center justify-center gap-1.5 py-1 text-center">
+<span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-label-md font-label-md text-on-surface-variant font-medium">All safety checks passed</span>
+</div>
+</footer>
+</main>
+<!-- Interactive Logic for Brand Chips & Toggle -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const instructions = {
+        xiaomi: 'Allow autostart in <span class="text-primary font-medium">Security</span> &gt; <span class="text-primary font-medium">Battery Saver</span> &gt; Choose <span class="text-primary font-medium">No restrictions</span>.',
+        samsung: 'Go to <span class="text-primary font-medium">Battery & Device Care</span> &gt; <span class="text-primary font-medium">Background limits</span> &gt; Add ReelGuard to <span class="text-primary font-medium">Never sleeping apps</span>.',
+        oppo: 'Open <span class="text-primary font-medium">Settings</span> &gt; <span class="text-primary font-medium">Battery</span> &gt; <span class="text-primary font-medium">More Settings</span> &gt; Enable <span class="text-primary font-medium">Allow Background Activity</span>.',
+        vivo: 'Navigate to <span class="text-primary font-medium">Settings</span> &gt; <span class="text-primary font-medium">Battery</span> &gt; <span class="text-primary font-medium">Background power consumption</span> &gt; Choose <span class="text-primary font-medium">High background power</span>.',
+        huawei: 'Go to <span class="text-primary font-medium">Battery</span> &gt; <span class="text-primary font-medium">App launch</span> &gt; Toggle off ReelGuard &gt; Enable <span class="text-primary font-medium">Auto-launch & Run in background</span>.',
+        infinix: 'Open <span class="text-primary font-medium">Phone Master</span> &gt; <span class="text-primary font-medium">Auto-start management</span> &gt; Enable ReelGuard toggle.'
+      };
+
+      const chips = document.querySelectorAll('.brand-chip');
+      const instructionText = document.getElementById('instruction-text');
+
+      chips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          // Deactivate all
+          chips.forEach(c => {
+            c.classList.remove('bg-primary/10', 'border-primary', 'text-primary');
+            c.classList.add('bg-surface-container-low', 'border-outline-variant/40', 'text-on-surface-variant');
+            const dot = c.querySelector('span');
+            if (dot) dot.remove();
+          });
+
+          // Activate clicked
+          chip.classList.remove('bg-surface-container-low', 'border-outline-variant/40', 'text-on-surface-variant');
+          chip.classList.add('bg-primary/10', 'border-primary', 'text-primary');
+
+          // Add indicator dot
+          const dot = document.createElement('span');
+          dot.className = 'w-1.5 h-1.5 rounded-full bg-primary-container';
+          chip.prepend(dot);
+
+          // Update text
+          const brandKey = chip.getAttribute('data-brand');
+          if (instructions[brandKey]) {
+            instructionText.innerHTML = instructions[brandKey];
+          }
+        });
+      });
+    });
+  </script>
+</body></html>

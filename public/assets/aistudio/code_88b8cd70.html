@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ReelGuard - Block Screen</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "background": "#081421",
+            "surface": "#111722",
+            "surface-container-low": "#101c2a",
+            "surface-container": "#15202e",
+            "surface-container-high": "#1f2b39",
+            "on-surface": "#d7e3f6",
+            "on-surface-variant": "#bacabf",
+            "outline": "#263042",
+            "outline-variant": "#3b4a42",
+            "primary": "#2ee6a6",
+            "on-primary": "#003825",
+            "secondary": "#38bdf8",
+            "tertiary": "#ffb547",
+            "error": "#ff6b6b",
+            "error-light": "#ffb4ab"
+          },
+          fontFamily: {
+            sans: ['Hanken Grotesk', 'sans-serif'],
+            mono: ['Space Grotesk', 'monospace']
+          }
+        }
+      }
+    }
+</script>
+<style>
+  body { font-family: 'Hanken Grotesk', sans-serif; background-color: #040f1c; color: #d7e3f6; }
+  .space-grotesk { font-family: 'Space Grotesk', monospace; }
+  @keyframes pulseGlow {
+    0%, 100% { opacity: 0.3; transform: scale(0.98); }
+    50% { opacity: 0.7; transform: scale(1.05); }
+  }
+  .animate-pulse-glow { animation: pulseGlow 2.5s infinite ease-in-out; }
+</style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+<!-- 412x915 Mobile Viewport Frame -->
+<div class="w-[412px] h-[915px] bg-[#081421] rounded-[36px] border border-[#263042] shadow-2xl flex flex-col justify-between overflow-hidden relative p-6">
+
+  <!-- Status Bar -->
+  <div class="flex justify-between items-center text-xs text-[#bacabf] pt-1 pb-4">
+    <span class="font-semibold space-grotesk">10:14</span>
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span>
+      <span class="material-symbols-outlined text-[14px]">wifi</span>
+      <span class="material-symbols-outlined text-[14px]">battery_full</span>
+    </div>
+  </div>
+
+  <div class="flex-1 flex flex-col items-center text-center justify-center space-y-6">
+
+    <!-- Top Shield Capsule Badge -->
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#15202e] border border-[#263042] shadow-sm">
+      <span class="w-2 h-2 rounded-full bg-[#ff6b6b] animate-pulse"></span>
+      <span class="material-symbols-outlined text-sm text-[#d7e3f6]">shield</span>
+      <span class="text-xs font-bold text-[#d7e3f6] space-grotesk tracking-wide">ReelGuard</span>
+    </div>
+
+    <!-- Calm Red Shield Graphic & Cooling Ring -->
+    <div class="relative w-28 h-28 flex items-center justify-center my-2">
+      <div class="absolute inset-0 rounded-full bg-[#ff6b6b]/10 blur-xl animate-pulse-glow"></div>
+      <svg class="w-28 h-28 transform -rotate-90 relative" viewBox="0 0 36 36">
+        <path class="text-[#263042]" stroke-width="3" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+        <path class="text-[#ff6b6b] transition-all duration-1000" stroke-dasharray="100, 100" stroke-width="3.5" stroke-linecap="round" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+      </svg>
+      <div class="absolute flex flex-col items-center">
+        <span class="material-symbols-outlined text-3xl text-[#ff6b6b]">shield_lock</span>
+      </div>
+    </div>
+
+    <!-- Main Title & Subtitle -->
+    <div class="space-y-2">
+      <h1 class="text-2xl font-bold text-[#d7e3f6] space-grotesk">Today's Limit Reached!</h1>
+      <p class="text-sm text-[#bacabf]">Stop scrolling and get back to life</p>
+    </div>
+
+    <!-- Stats Box -->
+    <div class="w-full bg-[#15202e] rounded-2xl border border-[#263042] p-4 flex justify-around items-center">
+      <div class="text-center">
+        <div class="text-xl font-bold text-[#ffb4ab] space-grotesk">20 / 20</div>
+        <div class="text-xs text-[#bacabf] mt-0.5">reels watched</div>
+      </div>
+      <div class="w-px h-8 bg-[#263042]"></div>
+      <div class="text-center">
+        <div class="text-xl font-bold text-[#38bdf8] space-grotesk">3 / 20</div>
+        <div class="text-xs text-[#bacabf] mt-0.5">mins active</div>
+      </div>
+    </div>
+
+    <!-- Cooling Countdown State -->
+    <div class="w-full bg-[#1f2b39]/80 rounded-xl border border-[#ff6b6b]/40 py-3 px-4 flex items-center justify-center gap-2">
+      <span class="material-symbols-outlined text-sm text-[#ff6b6b]">air</span>
+      <span id="breathText" class="text-xs font-semibold text-[#ffb4ab]">Take a breath... <span id="timerVal" class="font-bold space-grotesk text-sm">5</span></span>
+    </div>
+
+    <!-- Action Buttons Stack -->
+    <div class="w-full space-y-3 pt-2">
+      <!-- BUTTON 1: Filled Primary Button -->
+      <button class="w-full py-3.5 px-5 rounded-full bg-[#2ee6a6] hover:bg-[#2ee6a6]/90 text-[#003825] font-bold text-sm flex items-center justify-center gap-2 shadow-md transition-all active:scale-[0.98]">
+        <span class="material-symbols-outlined text-lg">calculate</span>
+        <span>Solve Math (+5 Reels) • 5/5 Left</span>
+      </button>
+
+      <!-- BUTTON 2: Tonal Container Button -->
+      <button class="w-full py-3.5 px-5 rounded-full bg-[#1f2b39] hover:bg-[#2a3644] text-[#d7e3f6] font-semibold text-sm flex items-center justify-center gap-2 border border-[#263042] transition-all active:scale-[0.98]">
+        <span class="material-symbols-outlined text-lg text-[#ffb547]">stars</span>
+        <span>Use 10 Points (+5 Reels) • Balance: 20</span>
+      </button>
+
+      <!-- BUTTON 3: Outline Button -->
+      <button class="w-full py-3.5 px-5 rounded-full bg-transparent hover:bg-[#15202e] text-[#38bdf8] font-semibold text-sm flex items-center justify-center gap-2 border border-[#3b4a42] transition-all active:scale-[0.98]">
+        <span class="material-symbols-outlined text-lg">chat</span>
+        <span>Message Mode (5-min Chat Pass)</span>
+      </button>
+
+      <!-- BUTTON 4: Text Quiet Button -->
+      <button class="w-full py-2 px-4 text-[#bacabf] hover:text-[#d7e3f6] font-medium text-xs flex items-center justify-center gap-1.5 transition-colors">
+        <span class="material-symbols-outlined text-base">home</span>
+        <span>Return to Home Screen</span>
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+  let seconds = 5;
+  const timerVal = document.getElementById('timerVal');
+  const breathText = document.getElementById('breathText');
+  const interval = setInterval(() => {
+    seconds--;
+    if (seconds > 0) {
+      timerVal.textContent = seconds;
+    } else {
+      clearInterval(interval);
+      breathText.innerHTML = "Cooling complete. Choose an action above.";
+      breathText.className = "text-xs font-semibold text-[#2ee6a6]";
+    }
+  }, 1000);
+</script>
+
+</body>
+</html>

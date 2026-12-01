@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ReelGuard - Message Mode Lock</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "background": "#081421",
+            "surface": "#111722",
+            "surface-container": "#15202e",
+            "surface-container-high": "#1f2b39",
+            "on-surface": "#d7e3f6",
+            "on-surface-variant": "#bacabf",
+            "outline": "#263042",
+            "primary": "#2ee6a6",
+            "secondary": "#38bdf8",
+            "error": "#ff6b6b"
+          },
+          fontFamily: {
+            sans: ['Hanken Grotesk', 'sans-serif'],
+            mono: ['Space Grotesk', 'monospace']
+          }
+        }
+      }
+    }
+</script>
+<style>
+  body { font-family: 'Hanken Grotesk', sans-serif; background-color: #040f1c; color: #d7e3f6; }
+  .space-grotesk { font-family: 'Space Grotesk', monospace; }
+</style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+<!-- 412x915 Mobile Viewport Frame -->
+<div class="w-[412px] h-[915px] bg-[#081421] rounded-[36px] border border-[#263042] shadow-2xl flex flex-col justify-between overflow-hidden relative p-6">
+
+  <!-- Status Bar -->
+  <div class="flex justify-between items-center text-xs text-[#bacabf] pt-1 pb-2">
+    <span class="font-semibold space-grotesk">10:18</span>
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span>
+      <span class="material-symbols-outlined text-[14px]">wifi</span>
+      <span class="material-symbols-outlined text-[14px]">battery_full</span>
+    </div>
+  </div>
+
+  <!-- Top Bar with Back Button -->
+  <div class="flex items-center gap-3 py-2">
+    <button class="w-10 h-10 rounded-full bg-[#15202e] border border-[#263042] flex items-center justify-center text-[#d7e3f6] hover:bg-[#1f2b39]">
+      <span class="material-symbols-outlined text-xl">arrow_back</span>
+    </button>
+    <h2 class="text-base font-bold text-[#d7e3f6] space-grotesk">Message Mode Active</h2>
+  </div>
+
+  <div class="flex-1 flex flex-col items-center text-center justify-center space-y-6 my-4">
+
+    <!-- Hero Lock & Chat Graphic -->
+    <div class="w-24 h-24 rounded-full bg-[#38bdf8]/15 border border-[#38bdf8]/40 flex items-center justify-center gap-1 shadow-lg">
+      <span class="material-symbols-outlined text-3xl text-[#ff6b6b]">lock</span>
+      <span class="material-symbols-outlined text-4xl text-[#38bdf8]">chat</span>
+    </div>
+
+    <!-- Main Title & Timer Capsule -->
+    <div class="space-y-3">
+      <h1 class="text-2xl font-bold text-[#d7e3f6] space-grotesk">Reels are locked!</h1>
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1f2b39] border border-[#38bdf8]/50 text-[#38bdf8]">
+        <span class="material-symbols-outlined text-sm">timer</span>
+        <span class="text-xs font-bold space-grotesk">You are in Message Mode (04:32 left)</span>
+      </div>
+    </div>
+
+    <!-- Mode Rules & Telemetry Card -->
+    <div class="w-full bg-[#15202e] rounded-2xl border border-[#263042] p-5 text-left space-y-4">
+      <h3 class="text-xs font-bold text-[#d7e3f6] uppercase tracking-wider space-grotesk">Mode Rules & Telemetry</h3>
+
+      <!-- Rule 1 -->
+      <div class="flex items-start gap-3">
+        <div class="w-6 h-6 rounded-full bg-[#ff6b6b]/20 flex items-center justify-center text-[#ff6b6b] mt-0.5 shrink-0">
+          <span class="material-symbols-outlined text-sm">block</span>
+        </div>
+        <div>
+          <div class="text-xs font-semibold text-[#d7e3f6]">Video Feeds Blocked</div>
+          <div class="text-[11px] text-[#bacabf] mt-0.5">Reels, Shorts, and TikTok video swipe feeds are strictly locked.</div>
+        </div>
+      </div>
+
+      <!-- Rule 2 -->
+      <div class="flex items-start gap-3">
+        <div class="w-6 h-6 rounded-full bg-[#2ee6a6]/20 flex items-center justify-center text-[#2ee6a6] mt-0.5 shrink-0">
+          <span class="material-symbols-outlined text-sm">check_circle</span>
+        </div>
+        <div>
+          <div class="text-xs font-semibold text-[#d7e3f6]">Direct Messaging Unlocked</div>
+          <div class="text-[11px] text-[#bacabf] mt-0.5">WhatsApp, Messenger, DMs and text chats remain accessible for essential communication.</div>
+        </div>
+      </div>
+
+      <!-- Rule 3 -->
+      <div class="flex items-start gap-3">
+        <div class="w-6 h-6 rounded-full bg-[#38bdf8]/20 flex items-center justify-center text-[#38bdf8] mt-0.5 shrink-0">
+          <span class="material-symbols-outlined text-sm">schedule</span>
+        </div>
+        <div>
+          <div class="text-xs font-semibold text-[#d7e3f6]">Automatic Expiry</div>
+          <div class="text-[11px] text-[#bacabf] mt-0.5">After 5 minutes, normal focus restrictions will resume.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Return Button -->
+  <div class="w-full pt-2">
+    <button class="w-full py-3.5 px-5 rounded-full bg-[#1f2b39] hover:bg-[#2a3644] text-[#d7e3f6] font-bold text-sm flex items-center justify-center gap-2 border border-[#263042] transition-all">
+      <span class="material-symbols-outlined text-base">arrow_back</span>
+      <span>Return to Home Screen</span>
+    </button>
+  </div>
+
+</div>
+
+</body>
+</html>

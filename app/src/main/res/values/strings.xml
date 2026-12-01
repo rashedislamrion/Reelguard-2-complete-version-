@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReelGuard</string>
+    <string name="app_tagline">Control your reels, control your life</string>
+    <string name="accessibility_service_label">ReelGuard Protection</string>
+    <string name="accessibility_service_description">Detects short-video (Reels/Shorts/TikTok) screens using view IDs and scroll events only. Never reads messages, text content, or passwords. 100% offline.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_protection">Protection Status</string>
+    <string name="notif_channel_protection_desc">Keeps ReelGuard active reliably in the background</string>
+    <string name="notif_channel_alerts">Budget Alerts</string>
+    <string name="notif_channel_alerts_desc" formatted="false">Reminders at 50%, 80%, and 100% of your daily limit</string>
+    <string name="notif_protection_active_title">Protection active</string>
+    <string name="notif_protection_active_body">Watched %1$d / %2$d reels today</string>
+    <string name="notif_body_time_only">%1$d of %2$d mins remaining today</string>
+    <string name="notif_body_both">%1$d / %2$d reels · %3$d mins remaining</string>
+    <string name="notif_protection_paused_title">Protection paused</string>
+    <string name="notif_protection_paused_body">Tap to resume reel guard</string>
+    <string name="notif_alert_50_title">50% of daily limit used</string>
+    <string name="notif_alert_50_body">You have watched %1$d of %2$d reels (%3$s).</string>
+    <string name="notif_alert_80_title">80% of daily limit used</string>
+    <string name="notif_alert_80_body">Slow down! Only %1$d reels or %2$s left today.</string>
+    <string name="notif_alert_100_title">Daily limit reached</string>
+    <string name="notif_alert_100_body">ReelGuard has locked reels for today. Great time for a break.</string>
+    <string name="notif_chat_pass_expired_title">Message mode ended</string>
+    <string name="notif_chat_pass_expired_body">Your chat pass finished. Reels remain locked.</string>
+
+    <!-- Onboarding -->
+    <string name="step_of">Step %1$d of 4</string>
+    <string name="skip">Skip</string>
+    <string name="continue_btn">Continue</string>
+    <string name="next_btn">Next</string>
+    <string name="finish_btn">Start ReelGuard</string>
+    <string name="onboarding_1_title">Take back your time</string>
+    <string name="onboarding_1_desc">ReelGuard helps you set healthy boundaries on short videos without guilt, accounts, or cloud tracking.</string>
+    <string name="choose_language">Choose Language / ভাষা নির্বাচন করুন</string>
+    <string name="change_lang_anytime">You can change language anytime in Settings</string>
+    <string name="privacy_promise_title">100% Private &amp; Offline</string>
+    <string name="privacy_bullet_1">Never reads chat text, comments, or passwords</string>
+    <string name="privacy_bullet_2">Zero INTERNET permission &amp; zero analytics</string>
+    <string name="privacy_bullet_3">All stats &amp; points stay strictly on your phone</string>
+
+    <string name="onboarding_2_title">Turn on Accessibility</string>
+    <string name="onboarding_2_desc">Required only to detect when a short video screen is active.</string>
+    <string name="prominent_disclosure">Prominent Disclosure</string>
+    <string name="disclosure_detail_1">Inspects only view IDs, class names, and vertical scroll events to recognize Reels, Shorts, and TikTok feeds.</string>
+    <string name="disclosure_detail_2">Never reads or stores text content, messages, comments, or passwords.</string>
+    <string name="disclosure_detail_3">100% offline — no data ever leaves this device.</string>
+    <string name="android_13_guide_title">Android 13+ Setup Guide (Sideloaded APKs)</string>
+    <string name="android_13_step_1">Tap \"ReelGuard\" in Accessibility and press OK (if blocked, proceed to step 2).</string>
+    <string name="android_13_step_2">Open App Info (long press app icon &gt; App info).</string>
+    <string name="android_13_step_3">Tap top-right 3-dot menu &gt; \"Allow restricted settings\".</string>
+    <string name="android_13_step_4">Return to Accessibility Settings and switch ReelGuard ON.</string>
+    <string name="open_accessibility_settings">Open Accessibility Settings</string>
+    <string name="open_app_info">Open App Info</string>
+    <string name="accessibility_enabled_badge">Accessibility Enabled</string>
+    <string name="accessibility_pending_badge">Waiting for Accessibility</string>
+
+    <string name="onboarding_3_title">Enable Floating Pill &amp; Shield</string>
+    <string name="onboarding_3_desc">Allow \"Display over other apps\" to show the top Dynamic-Island counter pill and the lock screen when your limit is reached.</string>
+    <string name="overlay_card_title">Display Over Other Apps</string>
+    <string name="overlay_card_desc">The live pill never blocks touches. The shield screen appears only when your daily limit is exhausted.</string>
+    <string name="open_overlay_settings">Grant Overlay Permission</string>
+    <string name="overlay_enabled_badge">Overlay Permission Granted</string>
+    <string name="overlay_pending_badge">Overlay Permission Needed</string>
+
+    <string name="onboarding_4_title">Keep ReelGuard running</string>
+    <string name="onboarding_4_desc">Enable notifications and exempt ReelGuard from aggressive battery savers so your daily counter never stops.</string>
+    <string name="notif_perm_title">Notifications (Android 13+)</string>
+    <string name="notif_perm_desc" formatted="false">Shows a quiet status indicator and alerts you at 50%, 80%, and 100% of your budget.</string>
+    <string name="grant_notifications">Allow Notifications</string>
+    <string name="notifications_granted">Notifications Allowed</string>
+    <string name="oem_battery_title">Auto-Start &amp; Battery Optimization</string>
+    <string name="oem_battery_desc">Select your phone brand for exact steps to keep ReelGuard alive in the background.</string>
+    <string name="disable_battery_opt">Disable Battery Optimization</string>
+    <string name="battery_opt_disabled">Battery Unrestricted</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="greeting_night">Stay mindful tonight</string>
+    <string name="protection_active">Protection Active</string>
+    <string name="protection_paused">Protection Paused</string>
+    <string name="protection_active_desc">Reels detector and limit guard are running</string>
+    <string name="protection_paused_desc">Tap toggle to resume short-video monitoring</string>
+    <string name="missing_accessibility_banner">Accessibility permission is off. ReelGuard cannot count or block reels.</string>
+    <string name="missing_overlay_banner">Overlay permission is off. Floating pill and lock shield are disabled.</string>
+    <string name="missing_notif_banner">Notification permission is off. Limit reminders will not appear.</string>
+    <string name="fix_btn">Fix</string>
+    <string name="target_reels_label">Target: %1$d reels</string>
+    <string name="target_time_label">Target: %1$d mins</string>
+    <string name="within_safe_limits">Within Safe Limits</string>
+    <string name="approaching_limit">Approaching Limit</string>
+    <string name="limit_reached_status">Limit Reached</string>
+    <string name="percent_consumed">%1$d%% Consumed</string>
+    <string name="todays_target_plan">Today\'s Plan</string>
+    <string name="plan_chip_prompt">Today I want max %1$d reels</string>
+    <string name="plan_time_prompt">Today I want max %1$d mins</string>
+    <string name="custom_rule">Custom</string>
+    <string name="active_badge">ACTIVE</string>
+    <string name="start_chat_pass">Start %1$d-min Chat Pass</string>
+    <string name="chat_pass_running">Message Mode Active · %1$s left</string>
+    <string name="stop_chat_pass">End</string>
+    <string name="todays_app_breakdown">Today\'s App Breakdown</string>
+    <string name="apps_monitored_count">%1$d apps monitored</string>
+    <string name="reels_unit">reels</string>
+    <string name="mins_unit">mins</string>
+    <string name="streak_days">%1$dd</string>
+    <string name="points_short">%1$dp</string>
+
+    <!-- Stats -->
+    <string name="usage_analytics">Usage Analytics</string>
+    <string name="stats_subtitle">Past 7 days reels &amp; focus breakdown</string>
+    <string name="daily_reel_count">Daily Reel Count</string>
+    <string name="daily_limit_tag">Daily Limit: %1$d</string>
+    <string name="safe_pace">Safe Pace</string>
+    <string name="days_safe_summary">%1$d of 7 days under limit</string>
+    <string name="weekly_total">Weekly Total</string>
+    <string name="daily_average">Daily Average</string>
+    <string name="best_day">Best Day</string>
+    <string name="current_streak">Current Streak</string>
+    <string name="reels_per_day">reels/day</string>
+    <string name="days_unit">%1$d Days</string>
+    <string name="zero_knowledge_title">90-Day Local History</string>
+    <string name="zero_knowledge_desc">90 days of usage history is stored strictly on your device. 100% offline, never synced to any cloud.</string>
+    <string name="no_data_yet">No reels recorded yet</string>
+
+    <!-- Block & Unlock -->
+    <string name="block_title">Today\'s limit reached</string>
+    <string name="block_subtitle">Stop scrolling and get back to life</string>
+    <string name="reels_watched_label">reels watched</string>
+    <string name="time_spent_label">time on reels</string>
+    <string name="cooling_wait">Take a breath… %1$ds</string>
+    <string name="cooling_ready">Cooling complete. Choose an option below.</string>
+    <string name="solve_math_btn">Solve math (+%1$d %2$s) · %3$d/%4$d left</string>
+    <string name="max_extensions_used">Daily extension limit (%1$d/%2$d) reached</string>
+    <string name="use_points_btn">Use 10 points (+%1$d %2$s) · Balance: %3$d</string>
+    <string name="not_enough_points">Need 10 points (Balance: %1$d)</string>
+    <string name="message_mode_btn">Message mode (%1$d-min pass) · %2$d/%3$d left</string>
+    <string name="message_mode_exhausted">Daily chat passes (%1$d/%2$d) used</string>
+    <string name="go_home_btn">Go Home</string>
+    <string name="math_challenge_title">Solve Math Challenge</string>
+    <string name="question_progress">Question %1$d of 3</string>
+    <string name="wrong_answer_reset">Wrong answer! Generating fresh questions…</string>
+    <string name="message_mode_toast">Reels are locked, you\'re in message mode</string>
+    <string name="pill_chat_prefix">Chat %1$s</string>
+    <string name="pill_nudge_text">Mindful check · %1$d reels</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings &amp; Controls</string>
+    <string name="settings_subtitle">Configure limits, pill, apps, and privacy</string>
+    <string name="permissions_status">Permission Status</string>
+    <string name="perm_accessibility">Accessibility Service</string>
+    <string name="perm_overlay">Display Over Other Apps</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_battery">Battery Unrestricted</string>
+    <string name="perm_ok">OK</string>
+    <string name="limits_budget">Limits &amp; Budget</string>
+    <string name="limit_mode">Limit Mode</string>
+    <string name="mode_reels">Reel Count</string>
+    <string name="mode_time">Time Only</string>
+    <string name="mode_both">Both</string>
+    <string name="daily_reel_limit">Daily Reel Limit</string>
+    <string name="daily_time_limit">Daily Time Limit</string>
+    <string name="per_app_override">Per-App Custom Limits</string>
+    <string name="per_app_override_desc">Override global daily limit for individual apps</string>
+    <string name="daily_reset_time">Daily Reset Time</string>
+    <string name="monitored_apps">Monitored Apps</string>
+    <string name="pill_settings">Dynamic-Island Pill</string>
+    <string name="pill_show_always">Show in entire monitored app</string>
+    <string name="pill_show_always_desc">Off: visible only on Reels screens</string>
+    <string name="pill_hide">Hide floating pill</string>
+    <string name="pill_size">Pill Size</string>
+    <string name="pill_opacity">Pill Opacity</string>
+    <string name="pill_offset">Vertical Offset</string>
+    <string name="debug_mode">Debug Mode</string>
+    <string name="debug_mode_desc">Show detected package + screen type inside the pill and enable Live Diagnostics</string>
+    <string name="calibration_dump_btn">Dump Screen Calibration Log</string>
+    <string name="calibration_share_btn">Share Calibration Log</string>
+    <string name="diag_title">Live Diagnostics &amp; Self-Test</string>
+    <string name="diag_service_status">Service Connected: %1$s</string>
+    <string name="diag_events_monitored">Monitored Events: %1$d / %2$d total</string>
+    <string name="diag_overlay_mode">Overlay Mode: %1$s</string>
+    <string name="diag_last_event">Last Event: %1$s (%2$s)</string>
+    <string name="diag_last_detection">Last Detection: Reels=%1$s (Score: %2$d)</string>
+    <string name="diag_swipes_counted">Swipes Counted: %1$d</string>
+    <string name="diag_test_pill">Test Pill (5s)</string>
+    <string name="diag_test_block">Test Block Screen</string>
+    <string name="diag_dump_10s">Dump Active Window in 10s</string>
+    <string name="diag_clear_log">Clear Log</string>
+    <string name="diag_log_cleared">Calibration log cleared</string>
+    <string name="detection_mode">Detection Mode</string>
+    <string name="mode_auto">AUTO</string>
+    <string name="mode_strict">STRICT</string>
+    <string name="mode_aggressive">AGGRESSIVE</string>
+    <string name="unmonitored_banner">Enable %1$s in Settings &gt; Monitored Apps to start guarding it.</string>
+    <string name="device_check_title">Device Check &amp; OEM Optimization</string>
+    <string name="detected_oem_label">Detected Brand: %1$s</string>
+    <string name="reduce_effects">Reduce Motion &amp; Glass Effects</string>
+    <string name="reduce_effects_desc">Disable glass blurs, animated background, and pill motion</string>
+    <string name="reminders_nudges">Reminders &amp; Nudges</string>
+    <string name="notify_50">50% Warning Notification</string>
+    <string name="notify_80">80% Warning Notification</string>
+    <string name="notify_100">100% Limit Notification</string>
+    <string name="nudge_every">Pill nudge every N reels</string>
+    <string name="challenge_settings">Unlock &amp; Message Mode</string>
+    <string name="challenge_difficulty">Math Difficulty</string>
+    <string name="diff_easy">Easy</string>
+    <string name="diff_medium">Medium</string>
+    <string name="diff_hard">Hard</string>
+    <string name="reward_reels">Math Reward (Reels)</string>
+    <string name="reward_minutes">Math Reward (Minutes)</string>
+    <string name="max_extensions">Max Extensions / Day</string>
+    <string name="chat_pass_duration">Chat Pass Duration</string>
+    <string name="max_chat_passes">Max Chat Passes / Day</string>
+    <string name="settings_lock">Settings Protection Lock</string>
+    <string name="settings_lock_desc">Require math + 30s wait to raise limits or disable protection</string>
+    <string name="theme_appearance">Theme &amp; Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="language_section">Language / ভাষা</string>
+    <string name="data_privacy">Backup, Reset &amp; Privacy</string>
+    <string name="export_backup">Export JSON Backup</string>
+    <string name="import_backup">Import JSON Backup</string>
+    <string name="reset_all_data">Reset All Data</string>
+    <string name="how_it_works_privacy">How It Works &amp; Privacy</string>
+    <string name="backup_exported">Backup exported successfully</string>
+    <string name="backup_imported">Backup restored successfully</string>
+    <string name="backup_failed">Backup error: %1$s</string>
+    <string name="reset_confirm_title">Reset all ReelGuard data?</string>
+    <string name="reset_confirm_msg">This will erase all 90-day statistics, streaks, points, and restore default limits.</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+
+    <!-- Settings Lock Dialog -->
+    <string name="settings_lock_title">Settings Protection</string>
+    <string name="settings_lock_subtitle">Solve the math challenge and wait out the 30s friction lock to weaken protection.</string>
+    <string name="wait_seconds">Wait %1$ds before unlock</string>
+    <string name="wait_complete">Timer finished! Enter your answer</string>
+    <string name="unlock_btn">Confirm &amp; Unlock</string>
+
+    <!-- Privacy Screen -->
+    <string name="privacy_hero_badge">100% OFFLINE &amp; PRIVATE</string>
+    <string name="privacy_hero_title">Your data never leaves your phone</string>
+    <string name="privacy_hero_desc">Zero network connectivity by design.</string>
+    <string name="privacy_a11y_title">How Accessibility Is Used</string>
+    <string name="privacy_a11y_ok_1">Inspects only view IDs, class names, and bounds to recognize short-video players (Reels, Shorts, TikTok).</string>
+    <string name="privacy_a11y_ok_2">Detects vertical scroll events to count reels watched in real time.</string>
+    <string name="privacy_a11y_no_1">NEVER reads on-screen text, chat messages, or comments.</string>
+    <string name="privacy_a11y_no_2">NEVER accesses passwords, OTPs, or financial info.</string>
+    <string name="privacy_no_internet_title">No INTERNET Permission</string>
+    <string name="privacy_no_internet_desc">ReelGuard\'s AndroidManifest.xml omits android.permission.INTERNET completely. The Android OS itself prevents any network socket from opening.</string>
+</resources>

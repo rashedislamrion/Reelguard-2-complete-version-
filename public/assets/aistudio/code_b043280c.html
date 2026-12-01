@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=412, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>ReelGuard - Settings &amp; Controls</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#bacabf",
+            "secondary": "#7bd0ff",
+            "tertiary-fixed": "#ffddb4",
+            "tertiary-fixed-dim": "#ffb955",
+            "surface-bright": "#2e3a48",
+            "on-primary-container": "#006244",
+            "surface-container": "#15202e",
+            "on-primary-fixed-variant": "#005137",
+            "surface-tint": "#23e1a1",
+            "inverse-surface": "#d7e3f6",
+            "on-tertiary-fixed": "#291800",
+            "surface-variant": "#2a3644",
+            "on-surface": "#d7e3f6",
+            "inverse-on-surface": "#26313f",
+            "tertiary-container": "#ffc069",
+            "surface-container-highest": "#2a3644",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-tertiary": "#452b00",
+            "surface-container-lowest": "#040f1c",
+            "on-tertiary-container": "#774d00",
+            "primary-container": "#2ee6a6",
+            "on-error": "#690005",
+            "outline-variant": "#3b4a42",
+            "tertiary": "#ffe3c3",
+            "on-secondary-container": "#00374d",
+            "on-secondary": "#00354a",
+            "surface-container-low": "#101c2a",
+            "background": "#081421",
+            "on-background": "#d7e3f6",
+            "error-container": "#93000a",
+            "surface": "#081421",
+            "error": "#ffb4ab",
+            "primary-fixed-dim": "#23e1a1",
+            "on-primary": "#003825",
+            "primary-fixed": "#52febc",
+            "outline": "#85948a",
+            "on-secondary-fixed": "#001e2c",
+            "secondary-fixed-dim": "#7bd0ff",
+            "inverse-primary": "#006c4b",
+            "on-error-container": "#ffdad6",
+            "primary": "#80ffc7",
+            "surface-dim": "#081421",
+            "secondary-fixed": "#c4e7ff",
+            "on-tertiary-fixed-variant": "#633f00",
+            "surface-container-high": "#1f2b39",
+            "secondary-container": "#00a6e0",
+            "on-primary-fixed": "#002114"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "margin": "1.25rem",
+            "space-xl": "1.75rem",
+            "gutter": "1rem",
+            "space-lg": "1.25rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Hanken Grotesk"],
+            "body-md": ["Hanken Grotesk"],
+            "headline-md": ["Space Grotesk"],
+            "label-lg": ["Hanken Grotesk"],
+            "headline-sm": ["Space Grotesk"],
+            "display-lg": ["Space Grotesk"],
+            "headline-lg": ["Space Grotesk"],
+            "title-md": ["Hanken Grotesk"],
+            "body-sm": ["Hanken Grotesk"],
+            "body-lg": ["Hanken Grotesk"],
+            "label-md": ["Hanken Grotesk"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    input[type=range] {
+      -webkit-appearance: none;
+      background: transparent;
+    }
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      height: 20px;
+      width: 20px;
+      border-radius: 9999px;
+      background: #2ee6a6;
+      cursor: pointer;
+      box-shadow: 0 0 10px rgba(46, 230, 166, 0.4);
+      margin-top: -6px;
+    }
+    input[type=range]::-webkit-slider-runnable-track {
+      width: 100%;
+      height: 8px;
+      cursor: pointer;
+      background: #15202e;
+      border-radius: 9999px;
+      border: 1px solid #3b4a42;
+    }
+    /* Hide scrollbars for clean sanctuary aesthetic */
+    ::-webkit-scrollbar {
+      display: none;
+    }
+    * {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen flex justify-center selection:bg-primary-container selection:text-on-primary-container">
+<!-- Mobile Viewport Shell (412x915 Portrait Canvas) -->
+<div class="w-full max-w-[412px] min-h-screen flex flex-col bg-surface relative pb-28">
+<!-- Top App Bar (Shared Component Anchor) -->
+<header class="sticky top-0 z-40 bg-background/95 backdrop-blur-md border-b border-outline-variant/30 flex justify-between items-center w-full px-margin py-space-sm max-w-[412px] mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-headline-sm" data-icon="shield">shield</span>
+<span class="text-headline-sm font-headline-sm font-bold text-on-surface tracking-tight">ReelGuard</span>
+</div>
+<div class="flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-surface-container border border-outline-variant/40">
+<span class="text-label-md font-label-md text-tertiary-fixed font-semibold">🔥 7d</span>
+</div>
+</header>
+<!-- Screen Title & Context Area -->
+<section class="px-margin pt-space-lg pb-space-sm">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="tune">tune</span>
+<span class="text-label-sm font-label-sm text-primary uppercase tracking-widest font-semibold">Control Plane</span>
+</div>
+<h1 class="text-headline-md font-headline-md text-on-surface tracking-tight">Settings &amp; Controls</h1>
+<p class="text-body-md font-body-md text-on-surface-variant mt-0.5">Configure limits, apps, and appearance</p>
+</section>
+<!-- Main Content Container -->
+<main class="px-margin flex flex-col gap-space-lg mt-space-sm">
+<!-- CARD 1: Limits & Budget -->
+<section class="bg-surface-container-low border border-outline-variant/40 rounded-[20px] p-space-lg relative overflow-hidden">
+<div class="flex items-center justify-between pb-space-md border-b border-outline-variant/20">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="timer">timer</span>
+</div>
+<div>
+<h2 class="text-title-md font-title-md text-on-surface">Limits &amp; Budget</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Active digital boundary parameters</p>
+</div>
+</div>
+<span class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest border border-outline-variant/40 text-label-sm font-label-sm text-primary">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+            Active
+          </span>
+</div>
+<div class="pt-space-md flex flex-col gap-space-lg">
+<!-- Limit Mode Segmented Control -->
+<div>
+<label class="text-label-md font-label-md text-on-surface-variant mb-2 block">Limit Mode</label>
+<div class="grid grid-cols-3 p-1 bg-surface-container-lowest rounded-xl border border-outline-variant/30 text-center">
+<button class="py-2 px-1 text-label-sm font-label-sm rounded-lg bg-primary-container text-on-primary-container font-semibold transition-all">
+                Reel Count
+              </button>
+<button class="py-2 px-1 text-label-sm font-label-sm text-on-surface-variant hover:text-on-surface transition-all">
+                Time Only
+              </button>
+<button class="py-2 px-1 text-label-sm font-label-sm text-on-surface-variant hover:text-on-surface transition-all">
+                Both
+              </button>
+</div>
+</div>
+<!-- Daily Reel Limit Stepper & Slider -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<span class="text-label-md font-label-md text-on-surface-variant">Daily Reel Limit</span>
+<div class="flex items-center gap-2 bg-surface-container-highest/40 px-2 py-1 rounded-lg border border-outline-variant/30">
+<button class="w-5 h-5 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]" data-icon="remove">remove</span>
+</button>
+<span class="text-title-md font-title-md text-primary font-bold min-w-[68px] text-center">30 reels</span>
+<button class="w-5 h-5 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<input class="w-full accent-primary-container" max="100" min="5" type="range" value="30"/>
+<div class="flex justify-between text-label-sm font-label-sm text-on-surface-variant/60 pt-0.5">
+<span>5 reels</span>
+<span>50 reels</span>
+<span>100 reels</span>
+</div>
+</div>
+<!-- Daily Time Limit Slider -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<span class="text-label-md font-label-md text-on-surface-variant">Daily Time Limit</span>
+<span class="text-title-md font-title-md text-primary font-bold bg-surface-container-highest/40 px-3 py-1 rounded-lg border border-outline-variant/30">30 mins</span>
+</div>
+<input class="w-full accent-primary-container" max="120" min="10" type="range" value="30"/>
+<div class="flex justify-between text-label-sm font-label-sm text-on-surface-variant/60 pt-0.5">
+<span>10m</span>
+<span>60m</span>
+<span>120m</span>
+</div>
+</div>
+<!-- Daily Reset Time -->
+<div class="pt-2 border-t border-outline-variant/20 flex items-center justify-between">
+<div>
+<p class="text-label-md font-label-md text-on-surface">Daily Reset Time</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Refreshes counters every 24 hours</p>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 bg-surface-container rounded-lg border border-outline-variant/40">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="schedule">schedule</span>
+<span class="text-label-sm font-label-sm text-on-surface font-semibold">00:00 AM (Midnight)</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CARD 2: Monitored Apps -->
+<section class="bg-surface-container-low border border-outline-variant/40 rounded-[20px] p-space-lg">
+<div class="flex items-center justify-between pb-space-sm border-b border-outline-variant/20 mb-space-sm">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="apps">apps</span>
+</div>
+<div>
+<h2 class="text-title-md font-title-md text-on-surface">Monitored Apps</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Platforms with active hook defense</p>
+</div>
+</div>
+<span class="text-label-sm font-label-sm text-primary font-bold">6 Active</span>
+</div>
+<div class="divide-y divide-outline-variant/20">
+<!-- Facebook -->
+<div class="py-2.5 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-secondary font-bold text-label-sm">F</div>
+<span class="text-body-md font-body-md text-on-surface">Facebook</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary-container after:border-outline-variant/30 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Facebook Lite -->
+<div class="py-2.5 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-secondary/70 font-bold text-label-sm">Fl</div>
+<span class="text-body-md font-body-md text-on-surface">Facebook Lite</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary-container after:border-outline-variant/30 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Instagram -->
+<div class="py-2.5 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-tertiary font-bold text-label-sm">IG</div>
+<span class="text-body-md font-body-md text-on-surface">Instagram</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary-container after:border-outline-variant/30 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Instagram Lite -->
+<div class="py-2.5 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-tertiary/70 font-bold text-label-sm">Il</div>
+<span class="text-body-md font-body-md text-on-surface">Instagram Lite</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary-container after:border-outline-variant/30 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- TikTok -->
+<div class="py-2.5 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-error font-bold text-label-sm">TT</div>
+<span class="text-body-md font-body-md text-on-surface">TikTok</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary-container after:border-outline-variant/30 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- YouTube Shorts -->
+<div class="py-2.5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-error font-bold text-label-sm">YT</div>
+<span class="text-body-md font-body-md text-on-surface">YouTube Shorts</span>
+<span class="px-1.5 py-0.5 rounded text-[10px] tracking-wider uppercase bg-surface-container text-on-surface-variant font-semibold border border-outline-variant/30">Optional</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary-container after:border-outline-variant/30 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- CARD 3: Theme & Appearance -->
+<section class="bg-surface-container-low border border-outline-variant/40 rounded-[20px] p-space-lg">
+<div class="flex items-center gap-2.5 pb-space-sm border-b border-outline-variant/20 mb-space-md">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="palette">palette</span>
+</div>
+<div>
+<h2 class="text-title-md font-title-md text-on-surface">Theme &amp; Appearance</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Sensory friction &amp; palette tuning</p>
+</div>
+</div>
+<!-- 2x2 Grid of Theme Selector Cards -->
+<label class="text-label-md font-label-md text-on-surface-variant mb-2.5 block">Theme Base</label>
+<div class="grid grid-cols-2 gap-2.5 mb-space-lg">
+<!-- System -->
+<div class="p-3 rounded-xl bg-surface-container border border-outline-variant/40 flex flex-col justify-between h-20 relative cursor-pointer hover:border-outline transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]" data-icon="settings_system_daydream">settings_system_daydream</span>
+<span class="text-label-md font-label-md text-on-surface">System</span>
+</div>
+<!-- Dark (Selected) -->
+<div class="p-3 rounded-xl bg-surface-container-high border-2 border-primary-container flex flex-col justify-between h-20 relative cursor-pointer">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="dark_mode">dark_mode</span>
+<span class="w-5 h-5 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined text-[14px] font-bold" data-icon="check">check</span>
+</span>
+</div>
+<span class="text-label-md font-label-md text-primary font-bold">Dark</span>
+</div>
+<!-- Light -->
+<div class="p-3 rounded-xl bg-surface-container border border-outline-variant/40 flex flex-col justify-between h-20 relative cursor-pointer hover:border-outline transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]" data-icon="light_mode">light_mode</span>
+<span class="text-label-md font-label-md text-on-surface">Light</span>
+</div>
+<!-- AMOLED Pure Black -->
+<div class="p-3 rounded-xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col justify-between h-20 relative cursor-pointer hover:border-outline transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]" data-icon="contrast">contrast</span>
+<span class="text-label-md font-label-md text-on-surface">AMOLED Black</span>
+</div>
+</div>
+<!-- Accent Color Picker (6 circles) -->
+<div>
+<label class="text-label-md font-label-md text-on-surface-variant mb-2.5 block">Accent Luminescence</label>
+<div class="flex items-center justify-between px-1">
+<!-- Mint Selected -->
+<button class="w-8 h-8 rounded-full bg-[#2ee6a6] ring-2 ring-offset-2 ring-offset-surface-container-low ring-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-surface-container-lowest text-[16px] font-bold" data-icon="check">check</span>
+</button>
+<!-- Sky -->
+<button class="w-8 h-8 rounded-full bg-[#7bd0ff] hover:scale-105 transition-transform"></button>
+<!-- Violet -->
+<button class="w-8 h-8 rounded-full bg-[#c084fc] hover:scale-105 transition-transform"></button>
+<!-- Amber -->
+<button class="w-8 h-8 rounded-full bg-[#ffb955] hover:scale-105 transition-transform"></button>
+<!-- Rose -->
+<button class="w-8 h-8 rounded-full bg-[#ff85a1] hover:scale-105 transition-transform"></button>
+<!-- Lime -->
+<button class="w-8 h-8 rounded-full bg-[#a3e635] hover:scale-105 transition-transform"></button>
+</div>
+</div>
+</section>
+<!-- CARD 4: Language -->
+<section class="bg-surface-container-low border border-outline-variant/40 rounded-[20px] p-space-lg">
+<div class="flex items-center gap-2.5 pb-space-sm border-b border-outline-variant/20 mb-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="language">language</span>
+</div>
+<div>
+<h2 class="text-title-md font-title-md text-on-surface">Language</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Interface localization</p>
+</div>
+</div>
+<!-- Segmented Selector -->
+<div class="grid grid-cols-3 p-1 bg-surface-container-lowest rounded-xl border border-outline-variant/30 text-center mt-2">
+<button class="py-2 px-1 text-label-sm font-label-sm text-on-surface-variant hover:text-on-surface transition-all">
+            Auto
+          </button>
+<button class="py-2 px-1 text-label-sm font-label-sm rounded-lg bg-primary-container text-on-primary-container font-semibold transition-all">
+            English
+          </button>
+<button class="py-2 px-1 text-label-sm font-label-sm text-on-surface-variant hover:text-on-surface transition-all">
+            বাংলা
+          </button>
+</div>
+</section>
+<!-- CARD 5: Reminders & Nudges -->
+<section class="bg-surface-container-low border border-outline-variant/40 rounded-[20px] p-space-lg">
+<div class="flex items-center gap-2.5 pb-space-sm border-b border-outline-variant/20 mb-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="notifications_active">notifications_active</span>
+</div>
+<div>
+<h2 class="text-title-md font-title-md text-on-surface">Reminders &amp; Nudges</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Threshold alerts &amp; subtle interrupters</p>
+</div>
+</div>
+<div class="divide-y divide-outline-variant/20">
+<!-- 50% Warning -->
+<div class="py-2.5 flex items-center justify-between">
+<div>
+<span class="text-body-md font-body-md text-on-surface">50% Warning</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Gentle heads-up at 15 reels / 15m</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary-container after:border-outline-variant/30 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- 80% Warning -->
+<div class="py-2.5 flex items-center justify-between">
+<div>
+<span class="text-body-md font-body-md text-on-surface">80% Warning</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Amber amber pulse at 24 reels</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary-container after:border-outline-variant/30 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- 100% Limit -->
+<div class="py-2.5 flex items-center justify-between">
+<div>
+<span class="text-body-md font-body-md text-on-surface">100% Limit</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Solid shield intervention trigger</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary-container after:border-outline-variant/30 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Stepper: Nudge in pill every N reels -->
+<div class="pt-3 flex items-center justify-between">
+<div>
+<span class="text-body-md font-body-md text-on-surface">Nudge in pill every N reels</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Floating telemetry toast cadence</p>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-highest/40 px-2 py-1.5 rounded-lg border border-outline-variant/30">
+<button class="w-6 h-6 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="remove">remove</span>
+</button>
+<span class="text-label-md font-label-md text-primary font-bold min-w-[56px] text-center">5 reels</span>
+<button class="w-6 h-6 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Shared Component Anchor) -->
+<!-- Docked full-width at bottom, 3-tab configuration with 'Settings' active -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-margin py-space-xs max-w-[412px] mx-auto bg-surface-container-low dark:bg-surface-container-low border-t border-outline-variant/30 dark:border-outline-variant/30">
+<!-- Home (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-space-md py-1 hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-transform duration-150" href="#home">
+<span class="material-symbols-outlined text-[22px]" data-icon="home">home</span>
+<span class="text-label-sm font-label-sm">Home</span>
+</a>
+<!-- Stats (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-space-md py-1 hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-transform duration-150" href="#stats">
+<span class="material-symbols-outlined text-[22px]" data-icon="analytics">analytics</span>
+<span class="text-label-sm font-label-sm">Stats</span>
+</a>
+<!-- Settings (Active Match via JSON instructions) -->
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container dark:bg-primary-container dark:text-on-primary-container rounded-full px-space-md py-1 active:scale-95 transition-transform duration-150" href="#settings">
+<span class="material-symbols-outlined text-[22px]" data-icon="settings">settings</span>
+<span class="text-label-sm font-label-sm font-semibold">Settings</span>
+</a>
+</nav>
+</div>
+</body></html>

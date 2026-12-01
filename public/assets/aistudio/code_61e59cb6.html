@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ReelGuard - Settings Lock Dialog</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "background": "#081421",
+            "surface": "#111722",
+            "surface-container": "#15202e",
+            "surface-container-high": "#1f2b39",
+            "surface-container-highest": "#2a3644",
+            "on-surface": "#d7e3f6",
+            "on-surface-variant": "#bacabf",
+            "outline": "#263042",
+            "primary": "#2ee6a6",
+            "on-primary": "#003825",
+            "tertiary": "#ffb547"
+          },
+          fontFamily: {
+            sans: ['Hanken Grotesk', 'sans-serif'],
+            mono: ['Space Grotesk', 'monospace']
+          }
+        }
+      }
+    }
+</script>
+<style>
+  body { font-family: 'Hanken Grotesk', sans-serif; background-color: #040f1c; color: #d7e3f6; }
+  .space-grotesk { font-family: 'Space Grotesk', monospace; }
+</style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+<!-- 412x915 Mobile Viewport Frame -->
+<div class="w-[412px] h-[915px] bg-[#081421] rounded-[36px] border border-[#263042] shadow-2xl flex flex-col justify-between overflow-hidden relative">
+
+  <!-- Background Settings Screen Preview (Dimmed Overlay) -->
+  <div class="absolute inset-0 p-6 opacity-30 pointer-events-none flex flex-col gap-4">
+    <div class="pt-8">
+      <h2 class="text-xl font-bold space-grotesk">ReelGuard Settings</h2>
+    </div>
+    <div class="w-full h-14 bg-[#15202e] rounded-xl"></div>
+    <div class="w-full h-14 bg-[#15202e] rounded-xl"></div>
+    <div class="w-full h-14 bg-[#15202e] rounded-xl"></div>
+    <div class="w-full h-14 bg-[#15202e] rounded-xl"></div>
+  </div>
+
+  <!-- Status Bar -->
+  <div class="px-6 pt-4 pb-2 flex justify-between items-center text-xs text-[#bacabf] z-20">
+    <span class="font-semibold space-grotesk">10:30</span>
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span>
+      <span class="material-symbols-outlined text-[14px]">wifi</span>
+      <span class="material-symbols-outlined text-[14px]">battery_full</span>
+    </div>
+  </div>
+
+  <!-- SETTINGS LOCK DIALOG CARD OVERLAY -->
+  <div class="flex-1 flex items-center justify-center p-5 z-20">
+    <div class="w-full bg-[#15202e] rounded-[24px] border border-[#263042] p-6 shadow-2xl flex flex-col items-center text-center space-y-5">
+
+      <!-- Header Icon -->
+      <div class="w-16 h-16 rounded-full bg-[#ffb547]/15 border border-[#ffb547]/50 flex items-center justify-center text-[#ffb547]">
+        <span class="material-symbols-outlined text-3xl">lock</span>
+      </div>
+
+      <!-- Title & Subtitle -->
+      <div class="space-y-1">
+        <h3 class="text-xl font-bold text-[#d7e3f6] space-grotesk">Settings Protection</h3>
+        <p class="text-xs text-[#bacabf] max-w-[90%] mx-auto">Solve the math challenge and wait out the friction lock to modify protection limits.</p>
+      </div>
+
+      <!-- Countdown Timer Status Capsule -->
+      <div id="timerCapsule" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1f2b39] border border-[#ffb547]/60 text-[#ffb547]">
+        <span class="material-symbols-outlined text-sm">timer</span>
+        <span id="timerText" class="text-xs font-bold space-grotesk">Wait <span id="timerVal">30</span>s before unlock</span>
+      </div>
+
+      <!-- Math Challenge Box -->
+      <div class="w-full bg-[#101c2a] rounded-2xl border border-[#263042] p-4 space-y-3">
+        <div class="text-2xl font-bold text-[#d7e3f6] space-grotesk tracking-widest">9 × 6 = ?</div>
+        <input id="answerInput" type="text" aria-label="Math answer" placeholder="Enter answer" class="w-36 text-center py-2 bg-[#1f2b39] border border-[#263042] rounded-xl text-lg font-bold space-grotesk text-[#d7e3f6] focus:outline-none focus:border-[#2ee6a6]" />
+      </div>
+
+      <!-- Quick Demo Switcher -->
+      <div class="flex gap-2 text-[10px]">
+        <button onclick="resetTimer()" class="px-2.5 py-1 rounded-md bg-[#1f2b39] text-[#38bdf8] border border-[#263042]">Reset Timer (30s)</button>
+        <button onclick="solveState()" class="px-2.5 py-1 rounded-md bg-[#1f2b39] text-[#2ee6a6] border border-[#263042]">Simulate Solved (0s + 54)</button>
+      </div>
+
+      <!-- Action Buttons Row -->
+      <div class="w-full grid grid-cols-2 gap-3 pt-1">
+        <button class="py-3 px-4 rounded-full bg-transparent hover:bg-[#1f2b39] text-[#d7e3f6] border border-[#3b4a42] font-semibold text-xs">
+          Cancel
+        </button>
+        <button id="confirmBtn" disabled class="py-3 px-4 rounded-full bg-[#2a3644] text-[#bacabf] font-bold text-xs transition-all cursor-not-allowed">
+          Wait 30s
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<script>
+  let seconds = 30;
+  const timerVal = document.getElementById('timerVal');
+  const timerText = document.getElementById('timerText');
+  const timerCapsule = document.getElementById('timerCapsule');
+  const confirmBtn = document.getElementById('confirmBtn');
+  const answerInput = document.getElementById('answerInput');
+
+  const interval = setInterval(() => {
+    if (seconds > 0) {
+      seconds--;
+      timerVal.textContent = seconds;
+      if (confirmBtn.getAttribute('disabled') !== null) {
+        confirmBtn.textContent = "Wait " + seconds + "s";
+      }
+    }
+  }, 1000);
+
+  function resetTimer() {
+    seconds = 30;
+    timerVal.textContent = "30";
+    answerInput.value = "";
+    confirmBtn.disabled = true;
+    confirmBtn.className = "py-3 px-4 rounded-full bg-[#2a3644] text-[#bacabf] font-bold text-xs transition-all cursor-not-allowed";
+    confirmBtn.textContent = "Wait 30s";
+    timerCapsule.className = "inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1f2b39] border border-[#ffb547]/60 text-[#ffb547]";
+    timerText.innerHTML = 'Wait <span id="timerVal">30</span>s before unlock';
+  }
+
+  function solveState() {
+    seconds = 0;
+    answerInput.value = "54";
+    confirmBtn.disabled = false;
+    confirmBtn.className = "py-3 px-4 rounded-full bg-[#2ee6a6] hover:bg-[#2ee6a6]/90 text-[#003825] font-bold text-xs transition-all cursor-pointer shadow-md";
+    confirmBtn.textContent = "Confirm & Unlock";
+    timerCapsule.className = "inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#2ee6a6]/20 border border-[#2ee6a6] text-[#2ee6a6]";
+    timerText.textContent = "Timer finished! Solved";
+  }
+</script>
+
+</body>
+</html>
